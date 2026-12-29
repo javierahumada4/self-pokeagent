@@ -1,0 +1,302 @@
+[
+  {
+    "id": "bug",
+    "damage_taken": {
+      "bug": 1,
+      "dragon": 1,
+      "electric": 1,
+      "fighting": 0.5,
+      "fire": 2,
+      "flying": 2,
+      "ghost": 1,
+      "grass": 0.5,
+      "ground": 0.5,
+      "ice": 1,
+      "normal": 1,
+      "poison": 2,
+      "psychic": 1,
+      "rock": 2,
+      "water": 1
+    }
+  },
+  {
+    "id": "dragon",
+    "damage_taken": {
+      "bug": 1,
+      "dragon": 2,
+      "electric": 0.5,
+      "fighting": 1,
+      "fire": 0.5,
+      "flying": 1,
+      "ghost": 1,
+      "grass": 0.5,
+      "ground": 1,
+      "ice": 2,
+      "normal": 1,
+      "poison": 1,
+      "psychic": 1,
+      "rock": 1,
+      "water": 0.5
+    }
+  },
+  {
+    "id": "electric",
+    "damage_taken": {
+      "bug": 1,
+      "dragon": 1,
+      "electric": 0.5,
+      "fighting": 1,
+      "fire": 1,
+      "flying": 0.5,
+      "ghost": 1,
+      "grass": 1,
+      "ground": 2,
+      "ice": 1,
+      "normal": 1,
+      "poison": 1,
+      "psychic": 1,
+      "rock": 1,
+      "water": 1
+    }
+  },
+  {
+    "id": "fighting",
+    "damage_taken": {
+      "bug": 0.5,
+      "dragon": 1,
+      "electric": 1,
+      "fighting": 1,
+      "fire": 1,
+      "flying": 2,
+      "ghost": 1,
+      "grass": 1,
+      "ground": 1,
+      "ice": 1,
+      "normal": 1,
+      "poison": 1,
+      "psychic": 2,
+      "rock": 0.5,
+      "water": 1
+    }
+  },
+  {
+    "id": "fire",
+    "damage_taken": {
+      "bug": 0.5,
+      "dragon": 1,
+      "electric": 1,
+      "fighting": 1,
+      "fire": 0.5,
+      "flying": 1,
+      "ghost": 1,
+      "grass": 0.5,
+      "ground": 2,
+      "ice": 1,
+      "normal": 1,
+      "poison": 1,
+      "psychic": 1,
+      "rock": 2,
+      "water": 2
+    }
+  },
+  {
+    "id": "flying",
+    "damage_taken": {
+      "bug": 0.5,
+      "dragon": 1,
+      "electric": 2,
+      "fighting": 0.5,
+      "fire": 1,
+      "flying": 1,
+      "ghost": 1,
+      "grass": 0.5,
+      "ground": 0,
+      "ice": 2,
+      "normal": 1,
+      "poison": 1,
+      "psychic": 1,
+      "rock": 2,
+      "water": 1
+    }
+  },
+  {
+    "id": "ghost",
+    "damage_taken": {
+      "bug": 0.5,
+      "dragon": 1,
+      "electric": 1,
+      "fighting": 0,
+      "fire": 1,
+      "flying": 1,
+      "ghost": 2,
+      "grass": 1,
+      "ground": 1,
+      "ice": 1,
+      "normal": 0,
+      "poison": 0.5,
+      "psychic": 1,
+      "rock": 1,
+      "water": 1
+    }
+  },
+  {
+    "id": "grass",
+    "damage_taken": {
+      "bug": 2,
+      "dragon": 1,
+      "electric": 0.5,
+      "fighting": 1,
+      "fire": 2,
+      "flying": 2,
+      "ghost": 1,
+      "grass": 0.5,
+      "ground": 0.5,
+      "ice": 2,
+      "normal": 1,
+      "poison": 2,
+      "psychic": 1,
+      "rock": 1,
+      "water": 0.5
+    }
+  },
+  {
+    "id": "ground",
+    "damage_taken": {
+      "bug": 1,
+      "dragon": 1,
+      "electric": 0,
+      "fighting": 1,
+      "fire": 1,
+      "flying": 1,
+      "ghost": 1,
+      "grass": 2,
+      "ground": 1,
+      "ice": 2,
+      "normal": 1,
+      "poison": 0.5,
+      "psychic": 1,
+      "rock": 0.5,
+      "water": 2
+    }
+  },
+  {
+    "id": "ice",
+    "damage_taken": {
+      "bug": 1,
+      "dragon": 1,
+      "electric": 1,
+      "fighting": 2,
+      "fire": 2,
+      "flying": 1,
+      "ghost": 1,
+      "grass": 1,
+      "ground": 1,
+      "ice": 0.5,
+      "normal": 1,
+      "poison": 1,
+      "psychic": 1,
+      "rock": 2,
+      "water": 1
+    }
+  },
+  {
+    "id": "normal",
+    "damage_taken": {
+      "bug": 1,
+      "dragon": 1,
+      "electric": 1,
+      "fighting": 2,
+      "fire": 1,
+      "flying": 1,
+      "ghost": 0,
+      "grass": 1,
+      "ground": 1,
+      "ice": 1,
+      "normal": 1,
+      "poison": 1,
+      "psychic": 1,
+      "rock": 1,
+      "water": 1
+    }
+  },
+  {
+    "id": "poison",
+    "damage_taken": {
+      "bug": 2,
+      "dragon": 1,
+      "electric": 1,
+      "fighting": 0.5,
+      "fire": 1,
+      "flying": 1,
+      "ghost": 1,
+      "grass": 0.5,
+      "ground": 2,
+      "ice": 1,
+      "normal": 1,
+      "poison": 0.5,
+      "psychic": 2,
+      "rock": 1,
+      "water": 1
+    }
+  },
+  {
+    "id": "psychic",
+    "damage_taken": {
+      "bug": 2,
+      "dragon": 1,
+      "electric": 1,
+      "fighting": 0.5,
+      "fire": 1,
+      "flying": 1,
+      "ghost": 0,
+      "grass": 1,
+      "ground": 1,
+      "ice": 1,
+      "normal": 1,
+      "poison": 1,
+      "psychic": 0.5,
+      "rock": 1,
+      "water": 1
+    }
+  },
+  {
+    "id": "rock",
+    "damage_taken": {
+      "bug": 1,
+      "dragon": 1,
+      "electric": 1,
+      "fighting": 2,
+      "fire": 0.5,
+      "flying": 0.5,
+      "ghost": 1,
+      "grass": 2,
+      "ground": 2,
+      "ice": 1,
+      "normal": 0.5,
+      "poison": 0.5,
+      "psychic": 1,
+      "rock": 1,
+      "water": 2
+    }
+  },
+  {
+    "id": "water",
+    "damage_taken": {
+      "bug": 1,
+      "dragon": 1,
+      "electric": 2,
+      "fighting": 1,
+      "fire": 0.5,
+      "flying": 1,
+      "ghost": 1,
+      "grass": 2,
+      "ground": 1,
+      "ice": 0.5,
+      "normal": 1,
+      "poison": 1,
+      "psychic": 1,
+      "rock": 1,
+      "water": 0.5
+    }
+  }
+]

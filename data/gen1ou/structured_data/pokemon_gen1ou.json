@@ -1,0 +1,5893 @@
+[
+  {
+    "id": "bulbasaur",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 49,
+      "defense": 49,
+      "special": 65,
+      "speed": 45
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "cut",
+      "doubleedge",
+      "growl",
+      "growth",
+      "leechseed",
+      "megadrain",
+      "mimic",
+      "poisonpowder",
+      "rage",
+      "razorleaf",
+      "reflect",
+      "rest",
+      "sleeppowder",
+      "solarbeam",
+      "substitute",
+      "swordsdance",
+      "tackle",
+      "takedown",
+      "toxic",
+      "vinewhip"
+    ]
+  },
+  {
+    "id": "ivysaur",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 62,
+      "defense": 63,
+      "special": 80,
+      "speed": 60
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "cut",
+      "doubleedge",
+      "growl",
+      "growth",
+      "leechseed",
+      "megadrain",
+      "mimic",
+      "poisonpowder",
+      "rage",
+      "razorleaf",
+      "reflect",
+      "rest",
+      "sleeppowder",
+      "solarbeam",
+      "substitute",
+      "swordsdance",
+      "tackle",
+      "takedown",
+      "toxic",
+      "vinewhip"
+    ]
+  },
+  {
+    "id": "venusaur",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 83,
+      "special": 100,
+      "speed": 80
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "cut",
+      "doubleedge",
+      "growl",
+      "growth",
+      "hyperbeam",
+      "leechseed",
+      "megadrain",
+      "mimic",
+      "poisonpowder",
+      "rage",
+      "razorleaf",
+      "reflect",
+      "rest",
+      "sleeppowder",
+      "solarbeam",
+      "substitute",
+      "swordsdance",
+      "tackle",
+      "takedown",
+      "toxic",
+      "vinewhip"
+    ]
+  },
+  {
+    "id": "charmander",
+    "types": [
+      "fire"
+    ],
+    "base_stats": {
+      "hp": 39,
+      "attack": 52,
+      "defense": 43,
+      "special": 50,
+      "speed": 65
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "cut",
+      "doubleedge",
+      "dragonrage",
+      "ember",
+      "fireblast",
+      "firespin",
+      "flamethrower",
+      "growl",
+      "leer",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "scratch",
+      "seismictoss",
+      "skullbash",
+      "slash",
+      "strength",
+      "submission",
+      "substitute",
+      "swift",
+      "swordsdance",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "charmeleon",
+    "types": [
+      "fire"
+    ],
+    "base_stats": {
+      "hp": 58,
+      "attack": 64,
+      "defense": 58,
+      "special": 65,
+      "speed": 80
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "cut",
+      "doubleedge",
+      "dragonrage",
+      "ember",
+      "fireblast",
+      "firespin",
+      "flamethrower",
+      "growl",
+      "leer",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "scratch",
+      "seismictoss",
+      "skullbash",
+      "slash",
+      "strength",
+      "submission",
+      "substitute",
+      "swift",
+      "swordsdance",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "charizard",
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 78,
+      "attack": 84,
+      "defense": 78,
+      "special": 85,
+      "speed": 100
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "cut",
+      "doubleedge",
+      "dragonrage",
+      "earthquake",
+      "ember",
+      "fireblast",
+      "firespin",
+      "flamethrower",
+      "growl",
+      "hyperbeam",
+      "leer",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "scratch",
+      "seismictoss",
+      "skullbash",
+      "slash",
+      "strength",
+      "submission",
+      "substitute",
+      "swift",
+      "swordsdance",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "squirtle",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 44,
+      "attack": 48,
+      "defense": 65,
+      "special": 50,
+      "speed": 43
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "blizzard",
+      "bodyslam",
+      "bubble",
+      "bubblebeam",
+      "counter",
+      "doubleedge",
+      "hydropump",
+      "icebeam",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "surf",
+      "tackle",
+      "tailwhip",
+      "takedown",
+      "toxic",
+      "watergun",
+      "withdraw"
+    ]
+  },
+  {
+    "id": "wartortle",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 59,
+      "attack": 63,
+      "defense": 80,
+      "special": 65,
+      "speed": 58
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "blizzard",
+      "bodyslam",
+      "bubble",
+      "bubblebeam",
+      "counter",
+      "doubleedge",
+      "hydropump",
+      "icebeam",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "surf",
+      "tackle",
+      "tailwhip",
+      "takedown",
+      "toxic",
+      "watergun",
+      "withdraw"
+    ]
+  },
+  {
+    "id": "blastoise",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 79,
+      "attack": 83,
+      "defense": 100,
+      "special": 85,
+      "speed": 78
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "blizzard",
+      "bodyslam",
+      "bubble",
+      "bubblebeam",
+      "counter",
+      "doubleedge",
+      "earthquake",
+      "hydropump",
+      "hyperbeam",
+      "icebeam",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "surf",
+      "tackle",
+      "tailwhip",
+      "takedown",
+      "toxic",
+      "watergun",
+      "withdraw"
+    ]
+  },
+  {
+    "id": "caterpie",
+    "types": [
+      "bug"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 30,
+      "defense": 35,
+      "special": 20,
+      "speed": 45
+    },
+    "learnset": [
+      "stringshot",
+      "tackle"
+    ]
+  },
+  {
+    "id": "metapod",
+    "types": [
+      "bug"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 20,
+      "defense": 55,
+      "special": 25,
+      "speed": 30
+    },
+    "learnset": [
+      "harden",
+      "stringshot",
+      "tackle"
+    ]
+  },
+  {
+    "id": "butterfree",
+    "types": [
+      "bug",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 45,
+      "defense": 50,
+      "special": 80,
+      "speed": 70
+    },
+    "learnset": [
+      "bide",
+      "confusion",
+      "doubleedge",
+      "flash",
+      "gust",
+      "harden",
+      "hyperbeam",
+      "megadrain",
+      "mimic",
+      "poisonpowder",
+      "psybeam",
+      "psychic",
+      "psywave",
+      "rage",
+      "razorwind",
+      "reflect",
+      "rest",
+      "sleeppowder",
+      "solarbeam",
+      "stringshot",
+      "stunspore",
+      "substitute",
+      "supersonic",
+      "swift",
+      "tackle",
+      "takedown",
+      "teleport",
+      "toxic",
+      "whirlwind"
+    ]
+  },
+  {
+    "id": "weedle",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 35,
+      "defense": 30,
+      "special": 20,
+      "speed": 50
+    },
+    "learnset": [
+      "poisonsting",
+      "stringshot"
+    ]
+  },
+  {
+    "id": "kakuna",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 25,
+      "defense": 50,
+      "special": 25,
+      "speed": 35
+    },
+    "learnset": [
+      "harden",
+      "poisonsting",
+      "stringshot"
+    ]
+  },
+  {
+    "id": "beedrill",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 80,
+      "defense": 40,
+      "special": 45,
+      "speed": 75
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "cut",
+      "doubleedge",
+      "focusenergy",
+      "furyattack",
+      "harden",
+      "hyperbeam",
+      "megadrain",
+      "mimic",
+      "pinmissile",
+      "poisonsting",
+      "rage",
+      "reflect",
+      "rest",
+      "skullbash",
+      "stringshot",
+      "substitute",
+      "swift",
+      "swordsdance",
+      "takedown",
+      "toxic",
+      "twineedle"
+    ]
+  },
+  {
+    "id": "pidgey",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 40,
+      "special": 35,
+      "speed": 56
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "doubleedge",
+      "gust",
+      "mimic",
+      "mirrormove",
+      "quickattack",
+      "rage",
+      "razorwind",
+      "reflect",
+      "rest",
+      "sandattack",
+      "skyattack",
+      "substitute",
+      "swift",
+      "takedown",
+      "toxic",
+      "whirlwind",
+      "wingattack"
+    ]
+  },
+  {
+    "id": "pidgeotto",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 63,
+      "attack": 60,
+      "defense": 55,
+      "special": 50,
+      "speed": 71
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "doubleedge",
+      "gust",
+      "mimic",
+      "mirrormove",
+      "quickattack",
+      "rage",
+      "razorwind",
+      "reflect",
+      "rest",
+      "sandattack",
+      "skyattack",
+      "substitute",
+      "swift",
+      "takedown",
+      "toxic",
+      "whirlwind",
+      "wingattack"
+    ]
+  },
+  {
+    "id": "pidgeot",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 83,
+      "attack": 80,
+      "defense": 75,
+      "special": 70,
+      "speed": 91
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "doubleedge",
+      "gust",
+      "hyperbeam",
+      "mimic",
+      "mirrormove",
+      "quickattack",
+      "rage",
+      "razorwind",
+      "reflect",
+      "rest",
+      "sandattack",
+      "skyattack",
+      "substitute",
+      "swift",
+      "takedown",
+      "toxic",
+      "whirlwind",
+      "wingattack"
+    ]
+  },
+  {
+    "id": "rattata",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 56,
+      "defense": 35,
+      "special": 25,
+      "speed": 72
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "focusenergy",
+      "hyperfang",
+      "mimic",
+      "quickattack",
+      "rage",
+      "rest",
+      "skullbash",
+      "substitute",
+      "superfang",
+      "swift",
+      "tackle",
+      "tailwhip",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "raticate",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 81,
+      "defense": 60,
+      "special": 50,
+      "speed": 97
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "focusenergy",
+      "hyperbeam",
+      "hyperfang",
+      "icebeam",
+      "mimic",
+      "quickattack",
+      "rage",
+      "rest",
+      "skullbash",
+      "substitute",
+      "superfang",
+      "swift",
+      "tackle",
+      "tailwhip",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "spearow",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 60,
+      "defense": 30,
+      "special": 31,
+      "speed": 70
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "doubleedge",
+      "drillpeck",
+      "furyattack",
+      "growl",
+      "leer",
+      "mimic",
+      "mirrormove",
+      "peck",
+      "rage",
+      "razorwind",
+      "rest",
+      "skyattack",
+      "substitute",
+      "swift",
+      "takedown",
+      "toxic",
+      "whirlwind"
+    ]
+  },
+  {
+    "id": "fearow",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 65,
+      "special": 61,
+      "speed": 100
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "doubleedge",
+      "drillpeck",
+      "furyattack",
+      "growl",
+      "hyperbeam",
+      "leer",
+      "mimic",
+      "mirrormove",
+      "peck",
+      "rage",
+      "razorwind",
+      "rest",
+      "skyattack",
+      "substitute",
+      "swift",
+      "takedown",
+      "toxic",
+      "whirlwind"
+    ]
+  },
+  {
+    "id": "ekans",
+    "types": [
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 60,
+      "defense": 44,
+      "special": 40,
+      "speed": 55
+    },
+    "learnset": [
+      "acid",
+      "bide",
+      "bite",
+      "bodyslam",
+      "doubleedge",
+      "earthquake",
+      "glare",
+      "leer",
+      "megadrain",
+      "mimic",
+      "poisonsting",
+      "rage",
+      "rest",
+      "rockslide",
+      "screech",
+      "skullbash",
+      "strength",
+      "substitute",
+      "takedown",
+      "toxic",
+      "wrap"
+    ]
+  },
+  {
+    "id": "arbok",
+    "types": [
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 69,
+      "special": 65,
+      "speed": 80
+    },
+    "learnset": [
+      "acid",
+      "bide",
+      "bite",
+      "bodyslam",
+      "doubleedge",
+      "earthquake",
+      "glare",
+      "hyperbeam",
+      "leer",
+      "megadrain",
+      "mimic",
+      "poisonsting",
+      "rage",
+      "rest",
+      "rockslide",
+      "screech",
+      "skullbash",
+      "strength",
+      "substitute",
+      "takedown",
+      "toxic",
+      "wrap"
+    ]
+  },
+  {
+    "id": "pikachu",
+    "types": [
+      "electric"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 55,
+      "defense": 30,
+      "special": 50,
+      "speed": 90
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "bodyslam",
+      "doubleedge",
+      "flash",
+      "growl",
+      "lightscreen",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "payday",
+      "quickattack",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "slam",
+      "submission",
+      "substitute",
+      "surf",
+      "swift",
+      "tailwhip",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "thundershock",
+      "thunderwave",
+      "toxic"
+    ]
+  },
+  {
+    "id": "raichu",
+    "types": [
+      "electric"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 55,
+      "special": 90,
+      "speed": 100
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "bodyslam",
+      "doubleedge",
+      "flash",
+      "growl",
+      "hyperbeam",
+      "lightscreen",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "payday",
+      "quickattack",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "slam",
+      "submission",
+      "substitute",
+      "surf",
+      "swift",
+      "tailwhip",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "thundershock",
+      "thunderwave",
+      "toxic"
+    ]
+  },
+  {
+    "id": "sandshrew",
+    "types": [
+      "ground"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 85,
+      "special": 30,
+      "speed": 40
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "cut",
+      "doubleedge",
+      "earthquake",
+      "furyswipes",
+      "mimic",
+      "poisonsting",
+      "rage",
+      "rest",
+      "rockslide",
+      "sandattack",
+      "scratch",
+      "seismictoss",
+      "skullbash",
+      "slash",
+      "strength",
+      "submission",
+      "substitute",
+      "swift",
+      "swordsdance",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "sandslash",
+    "types": [
+      "ground"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 110,
+      "special": 55,
+      "speed": 65
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "cut",
+      "doubleedge",
+      "earthquake",
+      "furyswipes",
+      "hyperbeam",
+      "mimic",
+      "poisonsting",
+      "rage",
+      "rest",
+      "rockslide",
+      "sandattack",
+      "scratch",
+      "seismictoss",
+      "skullbash",
+      "slash",
+      "strength",
+      "submission",
+      "substitute",
+      "swift",
+      "swordsdance",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "nidoranf",
+    "types": [
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 47,
+      "defense": 52,
+      "special": 40,
+      "speed": 41
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "blizzard",
+      "bodyslam",
+      "doubleedge",
+      "doublekick",
+      "furyswipes",
+      "growl",
+      "mimic",
+      "poisonsting",
+      "rage",
+      "reflect",
+      "rest",
+      "scratch",
+      "skullbash",
+      "substitute",
+      "tackle",
+      "tailwhip",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic"
+    ]
+  },
+  {
+    "id": "nidorina",
+    "types": [
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 62,
+      "defense": 67,
+      "special": 55,
+      "speed": 56
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "doublekick",
+      "furyswipes",
+      "growl",
+      "icebeam",
+      "mimic",
+      "poisonsting",
+      "rage",
+      "reflect",
+      "rest",
+      "scratch",
+      "skullbash",
+      "substitute",
+      "tackle",
+      "tailwhip",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "nidoqueen",
+    "types": [
+      "poison",
+      "ground"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 82,
+      "defense": 87,
+      "special": 75,
+      "speed": 76
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "counter",
+      "doubleedge",
+      "doublekick",
+      "earthquake",
+      "fireblast",
+      "furyswipes",
+      "growl",
+      "hyperbeam",
+      "icebeam",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "payday",
+      "poisonsting",
+      "rage",
+      "reflect",
+      "rest",
+      "rockslide",
+      "scratch",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "surf",
+      "tackle",
+      "tailwhip",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "nidoranm",
+    "types": [
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 46,
+      "attack": 57,
+      "defense": 40,
+      "special": 40,
+      "speed": 50
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "doubleedge",
+      "doublekick",
+      "focusenergy",
+      "furyattack",
+      "hornattack",
+      "leer",
+      "mimic",
+      "poisonsting",
+      "rage",
+      "reflect",
+      "rest",
+      "skullbash",
+      "substitute",
+      "tackle",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic"
+    ]
+  },
+  {
+    "id": "nidorino",
+    "types": [
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 61,
+      "attack": 72,
+      "defense": 57,
+      "special": 55,
+      "speed": 65
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "doublekick",
+      "focusenergy",
+      "furyattack",
+      "hornattack",
+      "icebeam",
+      "leer",
+      "mimic",
+      "poisonsting",
+      "rage",
+      "reflect",
+      "rest",
+      "skullbash",
+      "substitute",
+      "tackle",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "nidoking",
+    "types": [
+      "poison",
+      "ground"
+    ],
+    "base_stats": {
+      "hp": 81,
+      "attack": 92,
+      "defense": 77,
+      "special": 75,
+      "speed": 85
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "counter",
+      "doubleedge",
+      "doublekick",
+      "earthquake",
+      "fireblast",
+      "focusenergy",
+      "furyattack",
+      "hornattack",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "payday",
+      "poisonsting",
+      "rage",
+      "reflect",
+      "rest",
+      "rockslide",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "surf",
+      "tackle",
+      "takedown",
+      "thrash",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "clefairy",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 45,
+      "defense": 48,
+      "special": 60,
+      "speed": 35
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "counter",
+      "defensecurl",
+      "doubleedge",
+      "doubleslap",
+      "fireblast",
+      "flash",
+      "growl",
+      "icebeam",
+      "lightscreen",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "pound",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "sing",
+      "skullbash",
+      "solarbeam",
+      "strength",
+      "submission",
+      "substitute",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic",
+      "triattack",
+      "watergun"
+    ]
+  },
+  {
+    "id": "clefable",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 70,
+      "defense": 73,
+      "special": 85,
+      "speed": 60
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "counter",
+      "defensecurl",
+      "doubleedge",
+      "doubleslap",
+      "fireblast",
+      "flash",
+      "growl",
+      "hyperbeam",
+      "icebeam",
+      "lightscreen",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "pound",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "sing",
+      "skullbash",
+      "solarbeam",
+      "strength",
+      "submission",
+      "substitute",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic",
+      "triattack",
+      "watergun"
+    ]
+  },
+  {
+    "id": "vulpix",
+    "types": [
+      "fire"
+    ],
+    "base_stats": {
+      "hp": 38,
+      "attack": 41,
+      "defense": 40,
+      "special": 65,
+      "speed": 65
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "confuseray",
+      "doubleedge",
+      "ember",
+      "fireblast",
+      "firespin",
+      "flamethrower",
+      "mimic",
+      "quickattack",
+      "rage",
+      "reflect",
+      "rest",
+      "roar",
+      "skullbash",
+      "substitute",
+      "swift",
+      "tailwhip",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "ninetales",
+    "types": [
+      "fire"
+    ],
+    "base_stats": {
+      "hp": 73,
+      "attack": 76,
+      "defense": 75,
+      "special": 100,
+      "speed": 100
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "confuseray",
+      "doubleedge",
+      "ember",
+      "fireblast",
+      "firespin",
+      "flamethrower",
+      "hyperbeam",
+      "mimic",
+      "quickattack",
+      "rage",
+      "reflect",
+      "rest",
+      "roar",
+      "skullbash",
+      "substitute",
+      "swift",
+      "tailwhip",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "jigglypuff",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 115,
+      "attack": 45,
+      "defense": 20,
+      "special": 25,
+      "speed": 20
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "counter",
+      "defensecurl",
+      "disable",
+      "doubleedge",
+      "doubleslap",
+      "fireblast",
+      "flash",
+      "icebeam",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "pound",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "sing",
+      "skullbash",
+      "solarbeam",
+      "strength",
+      "submission",
+      "substitute",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic",
+      "triattack",
+      "watergun"
+    ]
+  },
+  {
+    "id": "wigglytuff",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 140,
+      "attack": 70,
+      "defense": 45,
+      "special": 50,
+      "speed": 45
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "counter",
+      "defensecurl",
+      "disable",
+      "doubleedge",
+      "doubleslap",
+      "fireblast",
+      "flash",
+      "hyperbeam",
+      "icebeam",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "pound",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "sing",
+      "skullbash",
+      "solarbeam",
+      "strength",
+      "submission",
+      "substitute",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic",
+      "triattack",
+      "watergun"
+    ]
+  },
+  {
+    "id": "zubat",
+    "types": [
+      "poison",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 35,
+      "special": 40,
+      "speed": 55
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "confuseray",
+      "doubleedge",
+      "haze",
+      "leechlife",
+      "megadrain",
+      "mimic",
+      "rage",
+      "razorwind",
+      "rest",
+      "substitute",
+      "supersonic",
+      "swift",
+      "takedown",
+      "toxic",
+      "whirlwind",
+      "wingattack"
+    ]
+  },
+  {
+    "id": "golbat",
+    "types": [
+      "poison",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 70,
+      "special": 75,
+      "speed": 90
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "confuseray",
+      "doubleedge",
+      "haze",
+      "hyperbeam",
+      "leechlife",
+      "megadrain",
+      "mimic",
+      "rage",
+      "razorwind",
+      "rest",
+      "screech",
+      "substitute",
+      "supersonic",
+      "swift",
+      "takedown",
+      "toxic",
+      "whirlwind",
+      "wingattack"
+    ]
+  },
+  {
+    "id": "oddish",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 50,
+      "defense": 55,
+      "special": 75,
+      "speed": 30
+    },
+    "learnset": [
+      "absorb",
+      "acid",
+      "bide",
+      "cut",
+      "doubleedge",
+      "megadrain",
+      "mimic",
+      "petaldance",
+      "poisonpowder",
+      "rage",
+      "reflect",
+      "rest",
+      "sleeppowder",
+      "solarbeam",
+      "stunspore",
+      "substitute",
+      "swordsdance",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "gloom",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 70,
+      "special": 85,
+      "speed": 40
+    },
+    "learnset": [
+      "absorb",
+      "acid",
+      "bide",
+      "cut",
+      "doubleedge",
+      "megadrain",
+      "mimic",
+      "petaldance",
+      "poisonpowder",
+      "rage",
+      "reflect",
+      "rest",
+      "sleeppowder",
+      "solarbeam",
+      "stunspore",
+      "substitute",
+      "swordsdance",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "vileplume",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 85,
+      "special": 100,
+      "speed": 50
+    },
+    "learnset": [
+      "absorb",
+      "acid",
+      "bide",
+      "bodyslam",
+      "cut",
+      "doubleedge",
+      "hyperbeam",
+      "megadrain",
+      "mimic",
+      "petaldance",
+      "poisonpowder",
+      "rage",
+      "reflect",
+      "rest",
+      "sleeppowder",
+      "solarbeam",
+      "stunspore",
+      "substitute",
+      "swordsdance",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "paras",
+    "types": [
+      "bug",
+      "grass"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 70,
+      "defense": 55,
+      "special": 55,
+      "speed": 25
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "cut",
+      "doubleedge",
+      "growth",
+      "leechlife",
+      "megadrain",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "scratch",
+      "skullbash",
+      "slash",
+      "solarbeam",
+      "spore",
+      "stunspore",
+      "substitute",
+      "swordsdance",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "parasect",
+    "types": [
+      "bug",
+      "grass"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 95,
+      "defense": 80,
+      "special": 80,
+      "speed": 30
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "cut",
+      "doubleedge",
+      "growth",
+      "hyperbeam",
+      "leechlife",
+      "megadrain",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "scratch",
+      "skullbash",
+      "slash",
+      "solarbeam",
+      "spore",
+      "stunspore",
+      "substitute",
+      "swordsdance",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "venonat",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 55,
+      "defense": 50,
+      "special": 40,
+      "speed": 45
+    },
+    "learnset": [
+      "bide",
+      "confusion",
+      "disable",
+      "doubleedge",
+      "flash",
+      "leechlife",
+      "megadrain",
+      "mimic",
+      "poisonpowder",
+      "psybeam",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "sleeppowder",
+      "solarbeam",
+      "stunspore",
+      "substitute",
+      "supersonic",
+      "tackle",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "venomoth",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 65,
+      "defense": 60,
+      "special": 90,
+      "speed": 90
+    },
+    "learnset": [
+      "bide",
+      "confusion",
+      "disable",
+      "doubleedge",
+      "flash",
+      "hyperbeam",
+      "leechlife",
+      "megadrain",
+      "mimic",
+      "poisonpowder",
+      "psybeam",
+      "psychic",
+      "psywave",
+      "rage",
+      "razorwind",
+      "reflect",
+      "rest",
+      "sleeppowder",
+      "solarbeam",
+      "stunspore",
+      "substitute",
+      "supersonic",
+      "swift",
+      "tackle",
+      "takedown",
+      "teleport",
+      "toxic",
+      "whirlwind"
+    ]
+  },
+  {
+    "id": "diglett",
+    "types": [
+      "ground"
+    ],
+    "base_stats": {
+      "hp": 10,
+      "attack": 55,
+      "defense": 25,
+      "special": 45,
+      "speed": 95
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "cut",
+      "doubleedge",
+      "earthquake",
+      "growl",
+      "mimic",
+      "rage",
+      "rest",
+      "rockslide",
+      "sandattack",
+      "scratch",
+      "slash",
+      "substitute",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "dugtrio",
+    "types": [
+      "ground"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 80,
+      "defense": 50,
+      "special": 70,
+      "speed": 120
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "cut",
+      "doubleedge",
+      "earthquake",
+      "growl",
+      "hyperbeam",
+      "mimic",
+      "rage",
+      "rest",
+      "rockslide",
+      "sandattack",
+      "scratch",
+      "slash",
+      "substitute",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "meowth",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 35,
+      "special": 40,
+      "speed": 90
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "furyswipes",
+      "growl",
+      "mimic",
+      "payday",
+      "rage",
+      "rest",
+      "scratch",
+      "screech",
+      "skullbash",
+      "slash",
+      "substitute",
+      "swift",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "persian",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 70,
+      "defense": 60,
+      "special": 65,
+      "speed": 115
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "furyswipes",
+      "growl",
+      "hyperbeam",
+      "mimic",
+      "payday",
+      "rage",
+      "rest",
+      "scratch",
+      "screech",
+      "skullbash",
+      "slash",
+      "substitute",
+      "swift",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "psyduck",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 52,
+      "defense": 48,
+      "special": 50,
+      "speed": 55
+    },
+    "learnset": [
+      "amnesia",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "confusion",
+      "counter",
+      "disable",
+      "doubleedge",
+      "furyswipes",
+      "hydropump",
+      "icebeam",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "payday",
+      "rage",
+      "rest",
+      "scratch",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "surf",
+      "swift",
+      "tailwhip",
+      "takedown",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "golduck",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 78,
+      "special": 80,
+      "speed": 85
+    },
+    "learnset": [
+      "amnesia",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "confusion",
+      "counter",
+      "disable",
+      "doubleedge",
+      "furyswipes",
+      "hydropump",
+      "hyperbeam",
+      "icebeam",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "payday",
+      "rage",
+      "rest",
+      "scratch",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "surf",
+      "swift",
+      "tailwhip",
+      "takedown",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "mankey",
+    "types": [
+      "fighting"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 80,
+      "defense": 35,
+      "special": 35,
+      "speed": 70
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "doubleedge",
+      "focusenergy",
+      "furyswipes",
+      "karatechop",
+      "leer",
+      "lowkick",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "payday",
+      "rage",
+      "rest",
+      "rockslide",
+      "scratch",
+      "screech",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "swift",
+      "takedown",
+      "thrash",
+      "thunder",
+      "thunderbolt",
+      "toxic"
+    ]
+  },
+  {
+    "id": "primeape",
+    "types": [
+      "fighting"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 105,
+      "defense": 60,
+      "special": 60,
+      "speed": 95
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "doubleedge",
+      "focusenergy",
+      "furyswipes",
+      "hyperbeam",
+      "karatechop",
+      "leer",
+      "lowkick",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "payday",
+      "rage",
+      "rest",
+      "rockslide",
+      "scratch",
+      "screech",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "swift",
+      "takedown",
+      "thrash",
+      "thunder",
+      "thunderbolt",
+      "toxic"
+    ]
+  },
+  {
+    "id": "growlithe",
+    "types": [
+      "fire"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 70,
+      "defense": 45,
+      "special": 50,
+      "speed": 60
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "bite",
+      "bodyslam",
+      "doubleedge",
+      "dragonrage",
+      "ember",
+      "fireblast",
+      "flamethrower",
+      "leer",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "roar",
+      "skullbash",
+      "substitute",
+      "swift",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "arcanine",
+    "types": [
+      "fire"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 110,
+      "defense": 80,
+      "special": 80,
+      "speed": 95
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "bite",
+      "bodyslam",
+      "doubleedge",
+      "dragonrage",
+      "ember",
+      "fireblast",
+      "flamethrower",
+      "hyperbeam",
+      "leer",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "roar",
+      "skullbash",
+      "substitute",
+      "swift",
+      "takedown",
+      "teleport",
+      "toxic"
+    ]
+  },
+  {
+    "id": "poliwag",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 50,
+      "defense": 40,
+      "special": 40,
+      "speed": 90
+    },
+    "learnset": [
+      "amnesia",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubble",
+      "bubblebeam",
+      "doubleedge",
+      "doubleslap",
+      "hydropump",
+      "hypnosis",
+      "icebeam",
+      "mimic",
+      "psychic",
+      "psywave",
+      "rage",
+      "rest",
+      "skullbash",
+      "substitute",
+      "surf",
+      "takedown",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "poliwhirl",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 65,
+      "special": 50,
+      "speed": 90
+    },
+    "learnset": [
+      "amnesia",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubble",
+      "bubblebeam",
+      "counter",
+      "doubleedge",
+      "doubleslap",
+      "earthquake",
+      "hydropump",
+      "hypnosis",
+      "icebeam",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "psychic",
+      "psywave",
+      "rage",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "surf",
+      "takedown",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "poliwrath",
+    "types": [
+      "water",
+      "fighting"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 85,
+      "defense": 95,
+      "special": 70,
+      "speed": 70
+    },
+    "learnset": [
+      "amnesia",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubble",
+      "bubblebeam",
+      "counter",
+      "doubleedge",
+      "doubleslap",
+      "earthquake",
+      "hydropump",
+      "hyperbeam",
+      "hypnosis",
+      "icebeam",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "psychic",
+      "psywave",
+      "rage",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "surf",
+      "takedown",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "abra",
+    "types": [
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 25,
+      "attack": 20,
+      "defense": 15,
+      "special": 105,
+      "speed": 90
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "doubleedge",
+      "flash",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "submission",
+      "substitute",
+      "takedown",
+      "teleport",
+      "thunderwave",
+      "toxic",
+      "triattack"
+    ]
+  },
+  {
+    "id": "kadabra",
+    "types": [
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 35,
+      "defense": 30,
+      "special": 120,
+      "speed": 105
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "confusion",
+      "counter",
+      "disable",
+      "doubleedge",
+      "flash",
+      "kinesis",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "psybeam",
+      "psychic",
+      "psywave",
+      "rage",
+      "recover",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "submission",
+      "substitute",
+      "takedown",
+      "teleport",
+      "thunderwave",
+      "toxic",
+      "triattack"
+    ]
+  },
+  {
+    "id": "alakazam",
+    "types": [
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 50,
+      "defense": 45,
+      "special": 135,
+      "speed": 120
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "confusion",
+      "counter",
+      "disable",
+      "doubleedge",
+      "flash",
+      "hyperbeam",
+      "kinesis",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "psybeam",
+      "psychic",
+      "psywave",
+      "rage",
+      "recover",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "submission",
+      "substitute",
+      "takedown",
+      "teleport",
+      "thunderwave",
+      "toxic",
+      "triattack"
+    ]
+  },
+  {
+    "id": "machop",
+    "types": [
+      "fighting"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 80,
+      "defense": 50,
+      "special": 35,
+      "speed": 35
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "doubleedge",
+      "earthquake",
+      "fireblast",
+      "focusenergy",
+      "karatechop",
+      "leer",
+      "lowkick",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "rage",
+      "rest",
+      "rockslide",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "machoke",
+    "types": [
+      "fighting"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 70,
+      "special": 50,
+      "speed": 45
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "doubleedge",
+      "earthquake",
+      "fireblast",
+      "focusenergy",
+      "karatechop",
+      "leer",
+      "lowkick",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "rage",
+      "rest",
+      "rockslide",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "machamp",
+    "types": [
+      "fighting"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 130,
+      "defense": 80,
+      "special": 65,
+      "speed": 55
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "doubleedge",
+      "earthquake",
+      "fireblast",
+      "focusenergy",
+      "hyperbeam",
+      "karatechop",
+      "leer",
+      "lowkick",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "rage",
+      "rest",
+      "rockslide",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "bellsprout",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 35,
+      "special": 70,
+      "speed": 40
+    },
+    "learnset": [
+      "acid",
+      "bide",
+      "cut",
+      "doubleedge",
+      "growth",
+      "megadrain",
+      "mimic",
+      "poisonpowder",
+      "rage",
+      "razorleaf",
+      "reflect",
+      "rest",
+      "slam",
+      "sleeppowder",
+      "solarbeam",
+      "stunspore",
+      "substitute",
+      "swordsdance",
+      "takedown",
+      "toxic",
+      "vinewhip",
+      "wrap"
+    ]
+  },
+  {
+    "id": "weepinbell",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 50,
+      "special": 85,
+      "speed": 55
+    },
+    "learnset": [
+      "acid",
+      "bide",
+      "cut",
+      "doubleedge",
+      "growth",
+      "megadrain",
+      "mimic",
+      "poisonpowder",
+      "rage",
+      "razorleaf",
+      "reflect",
+      "rest",
+      "slam",
+      "sleeppowder",
+      "solarbeam",
+      "stunspore",
+      "substitute",
+      "swordsdance",
+      "takedown",
+      "toxic",
+      "vinewhip",
+      "wrap"
+    ]
+  },
+  {
+    "id": "victreebel",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 105,
+      "defense": 65,
+      "special": 100,
+      "speed": 70
+    },
+    "learnset": [
+      "acid",
+      "bide",
+      "bodyslam",
+      "cut",
+      "doubleedge",
+      "growth",
+      "hyperbeam",
+      "megadrain",
+      "mimic",
+      "poisonpowder",
+      "rage",
+      "razorleaf",
+      "reflect",
+      "rest",
+      "slam",
+      "sleeppowder",
+      "solarbeam",
+      "stunspore",
+      "substitute",
+      "swordsdance",
+      "takedown",
+      "toxic",
+      "vinewhip",
+      "wrap"
+    ]
+  },
+  {
+    "id": "tentacool",
+    "types": [
+      "water",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 35,
+      "special": 100,
+      "speed": 70
+    },
+    "learnset": [
+      "acid",
+      "barrier",
+      "bide",
+      "blizzard",
+      "bubblebeam",
+      "constrict",
+      "cut",
+      "doubleedge",
+      "hydropump",
+      "icebeam",
+      "megadrain",
+      "mimic",
+      "poisonsting",
+      "rage",
+      "reflect",
+      "rest",
+      "screech",
+      "skullbash",
+      "substitute",
+      "supersonic",
+      "surf",
+      "swordsdance",
+      "takedown",
+      "toxic",
+      "watergun",
+      "wrap"
+    ]
+  },
+  {
+    "id": "tentacruel",
+    "types": [
+      "water",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 70,
+      "defense": 65,
+      "special": 120,
+      "speed": 100
+    },
+    "learnset": [
+      "acid",
+      "barrier",
+      "bide",
+      "blizzard",
+      "bubblebeam",
+      "constrict",
+      "cut",
+      "doubleedge",
+      "hydropump",
+      "hyperbeam",
+      "icebeam",
+      "megadrain",
+      "mimic",
+      "poisonsting",
+      "rage",
+      "reflect",
+      "rest",
+      "screech",
+      "skullbash",
+      "substitute",
+      "supersonic",
+      "surf",
+      "swordsdance",
+      "takedown",
+      "toxic",
+      "watergun",
+      "wrap"
+    ]
+  },
+  {
+    "id": "geodude",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 80,
+      "defense": 100,
+      "special": 30,
+      "speed": 20
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "defensecurl",
+      "doubleedge",
+      "earthquake",
+      "explosion",
+      "fireblast",
+      "harden",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "rage",
+      "rest",
+      "rockslide",
+      "rockthrow",
+      "seismictoss",
+      "selfdestruct",
+      "strength",
+      "submission",
+      "substitute",
+      "tackle",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "graveler",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 95,
+      "defense": 115,
+      "special": 45,
+      "speed": 35
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "defensecurl",
+      "doubleedge",
+      "earthquake",
+      "explosion",
+      "fireblast",
+      "harden",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "rage",
+      "rest",
+      "rockslide",
+      "rockthrow",
+      "seismictoss",
+      "selfdestruct",
+      "strength",
+      "submission",
+      "substitute",
+      "tackle",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "golem",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 110,
+      "defense": 130,
+      "special": 55,
+      "speed": 45
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "defensecurl",
+      "doubleedge",
+      "earthquake",
+      "explosion",
+      "fireblast",
+      "harden",
+      "hyperbeam",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "rage",
+      "rest",
+      "rockslide",
+      "rockthrow",
+      "seismictoss",
+      "selfdestruct",
+      "strength",
+      "submission",
+      "substitute",
+      "tackle",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "ponyta",
+    "types": [
+      "fire"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 85,
+      "defense": 55,
+      "special": 65,
+      "speed": 90
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "bodyslam",
+      "doubleedge",
+      "ember",
+      "fireblast",
+      "firespin",
+      "growl",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "skullbash",
+      "stomp",
+      "substitute",
+      "swift",
+      "tailwhip",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "rapidash",
+    "types": [
+      "fire"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 100,
+      "defense": 70,
+      "special": 80,
+      "speed": 105
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "bodyslam",
+      "doubleedge",
+      "ember",
+      "fireblast",
+      "firespin",
+      "growl",
+      "hyperbeam",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "skullbash",
+      "stomp",
+      "substitute",
+      "swift",
+      "tailwhip",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "slowpoke",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 65,
+      "defense": 65,
+      "special": 40,
+      "speed": 15
+    },
+    "learnset": [
+      "amnesia",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "confusion",
+      "disable",
+      "doubleedge",
+      "earthquake",
+      "fireblast",
+      "flash",
+      "growl",
+      "headbutt",
+      "icebeam",
+      "mimic",
+      "payday",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "skullbash",
+      "strength",
+      "substitute",
+      "surf",
+      "swift",
+      "takedown",
+      "teleport",
+      "thunderwave",
+      "toxic",
+      "triattack",
+      "watergun"
+    ]
+  },
+  {
+    "id": "slowbro",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 75,
+      "defense": 110,
+      "special": 80,
+      "speed": 30
+    },
+    "learnset": [
+      "amnesia",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "confusion",
+      "counter",
+      "disable",
+      "doubleedge",
+      "earthquake",
+      "fireblast",
+      "flash",
+      "growl",
+      "headbutt",
+      "hyperbeam",
+      "icebeam",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "payday",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "surf",
+      "swift",
+      "takedown",
+      "teleport",
+      "thunderwave",
+      "toxic",
+      "triattack",
+      "watergun",
+      "withdraw"
+    ]
+  },
+  {
+    "id": "magnemite",
+    "types": [
+      "electric"
+    ],
+    "base_stats": {
+      "hp": 25,
+      "attack": 35,
+      "defense": 70,
+      "special": 95,
+      "speed": 45
+    },
+    "learnset": [
+      "bide",
+      "doubleedge",
+      "flash",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "screech",
+      "sonicboom",
+      "substitute",
+      "supersonic",
+      "swift",
+      "tackle",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thundershock",
+      "thunderwave",
+      "toxic"
+    ]
+  },
+  {
+    "id": "magneton",
+    "types": [
+      "electric"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 60,
+      "defense": 95,
+      "special": 120,
+      "speed": 70
+    },
+    "learnset": [
+      "bide",
+      "doubleedge",
+      "flash",
+      "hyperbeam",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "screech",
+      "sonicboom",
+      "substitute",
+      "supersonic",
+      "swift",
+      "tackle",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thundershock",
+      "thunderwave",
+      "toxic"
+    ]
+  },
+  {
+    "id": "farfetchd",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "attack": 65,
+      "defense": 55,
+      "special": 58,
+      "speed": 60
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "bodyslam",
+      "cut",
+      "doubleedge",
+      "furyattack",
+      "leer",
+      "mimic",
+      "peck",
+      "rage",
+      "razorwind",
+      "reflect",
+      "rest",
+      "sandattack",
+      "skullbash",
+      "slash",
+      "substitute",
+      "swift",
+      "swordsdance",
+      "takedown",
+      "toxic",
+      "whirlwind"
+    ]
+  },
+  {
+    "id": "doduo",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 85,
+      "defense": 45,
+      "special": 35,
+      "speed": 75
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "bodyslam",
+      "doubleedge",
+      "drillpeck",
+      "furyattack",
+      "growl",
+      "mimic",
+      "peck",
+      "rage",
+      "reflect",
+      "rest",
+      "skullbash",
+      "skyattack",
+      "substitute",
+      "takedown",
+      "toxic",
+      "triattack",
+      "whirlwind"
+    ]
+  },
+  {
+    "id": "dodrio",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 110,
+      "defense": 70,
+      "special": 60,
+      "speed": 100
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "bodyslam",
+      "doubleedge",
+      "drillpeck",
+      "furyattack",
+      "growl",
+      "hyperbeam",
+      "mimic",
+      "peck",
+      "rage",
+      "reflect",
+      "rest",
+      "skullbash",
+      "skyattack",
+      "substitute",
+      "takedown",
+      "toxic",
+      "triattack",
+      "whirlwind"
+    ]
+  },
+  {
+    "id": "seel",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 45,
+      "defense": 55,
+      "special": 70,
+      "speed": 45
+    },
+    "learnset": [
+      "aurorabeam",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "growl",
+      "headbutt",
+      "icebeam",
+      "mimic",
+      "payday",
+      "rage",
+      "rest",
+      "skullbash",
+      "strength",
+      "substitute",
+      "surf",
+      "takedown",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "dewgong",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 70,
+      "defense": 80,
+      "special": 95,
+      "speed": 70
+    },
+    "learnset": [
+      "aurorabeam",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "growl",
+      "headbutt",
+      "hyperbeam",
+      "icebeam",
+      "mimic",
+      "payday",
+      "rage",
+      "rest",
+      "skullbash",
+      "strength",
+      "substitute",
+      "surf",
+      "takedown",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "grimer",
+    "types": [
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 80,
+      "defense": 50,
+      "special": 40,
+      "speed": 25
+    },
+    "learnset": [
+      "acidarmor",
+      "bide",
+      "bodyslam",
+      "disable",
+      "explosion",
+      "fireblast",
+      "harden",
+      "megadrain",
+      "mimic",
+      "poisongas",
+      "pound",
+      "rage",
+      "rest",
+      "screech",
+      "selfdestruct",
+      "sludge",
+      "substitute",
+      "thunder",
+      "thunderbolt",
+      "toxic"
+    ]
+  },
+  {
+    "id": "muk",
+    "types": [
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 105,
+      "attack": 105,
+      "defense": 75,
+      "special": 65,
+      "speed": 50
+    },
+    "learnset": [
+      "acidarmor",
+      "bide",
+      "bodyslam",
+      "disable",
+      "explosion",
+      "fireblast",
+      "harden",
+      "hyperbeam",
+      "megadrain",
+      "mimic",
+      "poisongas",
+      "pound",
+      "rage",
+      "rest",
+      "screech",
+      "selfdestruct",
+      "sludge",
+      "substitute",
+      "thunder",
+      "thunderbolt",
+      "toxic"
+    ]
+  },
+  {
+    "id": "shellder",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 65,
+      "defense": 100,
+      "special": 45,
+      "speed": 40
+    },
+    "learnset": [
+      "aurorabeam",
+      "bide",
+      "blizzard",
+      "bubblebeam",
+      "clamp",
+      "doubleedge",
+      "explosion",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "selfdestruct",
+      "substitute",
+      "supersonic",
+      "surf",
+      "swift",
+      "tackle",
+      "takedown",
+      "teleport",
+      "toxic",
+      "triattack",
+      "watergun",
+      "withdraw"
+    ]
+  },
+  {
+    "id": "cloyster",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 95,
+      "defense": 180,
+      "special": 85,
+      "speed": 70
+    },
+    "learnset": [
+      "aurorabeam",
+      "bide",
+      "blizzard",
+      "bubblebeam",
+      "clamp",
+      "doubleedge",
+      "explosion",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "selfdestruct",
+      "spikecannon",
+      "substitute",
+      "supersonic",
+      "surf",
+      "swift",
+      "tackle",
+      "takedown",
+      "teleport",
+      "toxic",
+      "triattack",
+      "watergun",
+      "withdraw"
+    ]
+  },
+  {
+    "id": "gastly",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 35,
+      "defense": 30,
+      "special": 100,
+      "speed": 80
+    },
+    "learnset": [
+      "bide",
+      "confuseray",
+      "dreameater",
+      "explosion",
+      "hypnosis",
+      "lick",
+      "megadrain",
+      "mimic",
+      "nightshade",
+      "psychic",
+      "psywave",
+      "rage",
+      "rest",
+      "selfdestruct",
+      "substitute",
+      "thunder",
+      "thunderbolt",
+      "toxic"
+    ]
+  },
+  {
+    "id": "haunter",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 50,
+      "defense": 45,
+      "special": 115,
+      "speed": 95
+    },
+    "learnset": [
+      "bide",
+      "confuseray",
+      "dreameater",
+      "explosion",
+      "hypnosis",
+      "lick",
+      "megadrain",
+      "mimic",
+      "nightshade",
+      "psychic",
+      "psywave",
+      "rage",
+      "rest",
+      "selfdestruct",
+      "substitute",
+      "thunder",
+      "thunderbolt",
+      "toxic"
+    ]
+  },
+  {
+    "id": "gengar",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 60,
+      "special": 130,
+      "speed": 110
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "confuseray",
+      "counter",
+      "doubleedge",
+      "dreameater",
+      "explosion",
+      "hyperbeam",
+      "hypnosis",
+      "lick",
+      "megadrain",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "nightshade",
+      "psychic",
+      "psywave",
+      "rage",
+      "rest",
+      "seismictoss",
+      "selfdestruct",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic"
+    ]
+  },
+  {
+    "id": "onix",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 45,
+      "defense": 160,
+      "special": 30,
+      "speed": 70
+    },
+    "learnset": [
+      "bide",
+      "bind",
+      "bodyslam",
+      "doubleedge",
+      "earthquake",
+      "explosion",
+      "harden",
+      "mimic",
+      "rage",
+      "rest",
+      "rockslide",
+      "rockthrow",
+      "screech",
+      "selfdestruct",
+      "skullbash",
+      "slam",
+      "strength",
+      "substitute",
+      "tackle",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "drowzee",
+    "types": [
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 48,
+      "defense": 45,
+      "special": 90,
+      "speed": 42
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "confusion",
+      "counter",
+      "disable",
+      "doubleedge",
+      "dreameater",
+      "flash",
+      "headbutt",
+      "hypnosis",
+      "meditate",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "poisongas",
+      "pound",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "submission",
+      "substitute",
+      "takedown",
+      "teleport",
+      "thunderwave",
+      "toxic",
+      "triattack"
+    ]
+  },
+  {
+    "id": "hypno",
+    "types": [
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 85,
+      "attack": 73,
+      "defense": 70,
+      "special": 115,
+      "speed": 67
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "confusion",
+      "counter",
+      "disable",
+      "doubleedge",
+      "dreameater",
+      "flash",
+      "headbutt",
+      "hyperbeam",
+      "hypnosis",
+      "meditate",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "poisongas",
+      "pound",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "submission",
+      "substitute",
+      "takedown",
+      "teleport",
+      "thunderwave",
+      "toxic",
+      "triattack"
+    ]
+  },
+  {
+    "id": "krabby",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 105,
+      "defense": 90,
+      "special": 25,
+      "speed": 50
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubble",
+      "bubblebeam",
+      "crabhammer",
+      "cut",
+      "doubleedge",
+      "harden",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "rest",
+      "stomp",
+      "strength",
+      "substitute",
+      "surf",
+      "swordsdance",
+      "takedown",
+      "toxic",
+      "visegrip",
+      "watergun"
+    ]
+  },
+  {
+    "id": "kingler",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 130,
+      "defense": 115,
+      "special": 50,
+      "speed": 75
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubble",
+      "bubblebeam",
+      "crabhammer",
+      "cut",
+      "doubleedge",
+      "harden",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "rest",
+      "stomp",
+      "strength",
+      "substitute",
+      "surf",
+      "swordsdance",
+      "takedown",
+      "toxic",
+      "visegrip",
+      "watergun"
+    ]
+  },
+  {
+    "id": "voltorb",
+    "types": [
+      "electric"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 50,
+      "special": 55,
+      "speed": 100
+    },
+    "learnset": [
+      "bide",
+      "explosion",
+      "flash",
+      "lightscreen",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "screech",
+      "selfdestruct",
+      "sonicboom",
+      "substitute",
+      "swift",
+      "tackle",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic"
+    ]
+  },
+  {
+    "id": "electrode",
+    "types": [
+      "electric"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 70,
+      "special": 80,
+      "speed": 140
+    },
+    "learnset": [
+      "bide",
+      "explosion",
+      "flash",
+      "hyperbeam",
+      "lightscreen",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "screech",
+      "selfdestruct",
+      "skullbash",
+      "sonicboom",
+      "substitute",
+      "swift",
+      "tackle",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic"
+    ]
+  },
+  {
+    "id": "exeggcute",
+    "types": [
+      "grass",
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 80,
+      "special": 60,
+      "speed": 40
+    },
+    "learnset": [
+      "barrage",
+      "bide",
+      "doubleedge",
+      "eggbomb",
+      "explosion",
+      "hypnosis",
+      "leechseed",
+      "mimic",
+      "poisonpowder",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "selfdestruct",
+      "sleeppowder",
+      "solarbeam",
+      "stunspore",
+      "substitute",
+      "takedown",
+      "teleport",
+      "toxic"
+    ]
+  },
+  {
+    "id": "exeggutor",
+    "types": [
+      "grass",
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 95,
+      "defense": 85,
+      "special": 125,
+      "speed": 55
+    },
+    "learnset": [
+      "barrage",
+      "bide",
+      "doubleedge",
+      "eggbomb",
+      "explosion",
+      "hyperbeam",
+      "hypnosis",
+      "leechseed",
+      "megadrain",
+      "mimic",
+      "poisonpowder",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "selfdestruct",
+      "sleeppowder",
+      "solarbeam",
+      "stomp",
+      "strength",
+      "stunspore",
+      "substitute",
+      "takedown",
+      "teleport",
+      "toxic"
+    ]
+  },
+  {
+    "id": "cubone",
+    "types": [
+      "ground"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 95,
+      "special": 40,
+      "speed": 35
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "boneclub",
+      "bonemerang",
+      "bubblebeam",
+      "counter",
+      "doubleedge",
+      "earthquake",
+      "fireblast",
+      "focusenergy",
+      "growl",
+      "headbutt",
+      "icebeam",
+      "leer",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "rage",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "tailwhip",
+      "takedown",
+      "thrash",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "marowak",
+    "types": [
+      "ground"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 80,
+      "defense": 110,
+      "special": 50,
+      "speed": 45
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "boneclub",
+      "bonemerang",
+      "bubblebeam",
+      "counter",
+      "doubleedge",
+      "earthquake",
+      "fireblast",
+      "focusenergy",
+      "growl",
+      "headbutt",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "rage",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "tailwhip",
+      "takedown",
+      "thrash",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "hitmonlee",
+    "types": [
+      "fighting"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 120,
+      "defense": 53,
+      "special": 35,
+      "speed": 87
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "doubleedge",
+      "doublekick",
+      "focusenergy",
+      "highjumpkick",
+      "jumpkick",
+      "meditate",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "rage",
+      "rest",
+      "rollingkick",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "swift",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "hitmonchan",
+    "types": [
+      "fighting"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 105,
+      "defense": 79,
+      "special": 35,
+      "speed": 76
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "bodyslam",
+      "cometpunch",
+      "counter",
+      "doubleedge",
+      "firepunch",
+      "icepunch",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "rage",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "swift",
+      "takedown",
+      "thunderpunch",
+      "toxic"
+    ]
+  },
+  {
+    "id": "lickitung",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 55,
+      "defense": 75,
+      "special": 60,
+      "speed": 30
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "counter",
+      "cut",
+      "defensecurl",
+      "disable",
+      "doubleedge",
+      "earthquake",
+      "fireblast",
+      "hyperbeam",
+      "icebeam",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "rage",
+      "rest",
+      "screech",
+      "seismictoss",
+      "skullbash",
+      "slam",
+      "stomp",
+      "strength",
+      "submission",
+      "substitute",
+      "supersonic",
+      "surf",
+      "swordsdance",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun",
+      "wrap"
+    ]
+  },
+  {
+    "id": "koffing",
+    "types": [
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 65,
+      "defense": 95,
+      "special": 60,
+      "speed": 35
+    },
+    "learnset": [
+      "bide",
+      "explosion",
+      "fireblast",
+      "haze",
+      "mimic",
+      "rage",
+      "rest",
+      "selfdestruct",
+      "sludge",
+      "smog",
+      "smokescreen",
+      "substitute",
+      "tackle",
+      "thunder",
+      "thunderbolt",
+      "toxic"
+    ]
+  },
+  {
+    "id": "weezing",
+    "types": [
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 120,
+      "special": 85,
+      "speed": 60
+    },
+    "learnset": [
+      "bide",
+      "explosion",
+      "fireblast",
+      "haze",
+      "hyperbeam",
+      "mimic",
+      "rage",
+      "rest",
+      "selfdestruct",
+      "sludge",
+      "smog",
+      "smokescreen",
+      "substitute",
+      "tackle",
+      "thunder",
+      "thunderbolt",
+      "toxic"
+    ]
+  },
+  {
+    "id": "rhyhorn",
+    "types": [
+      "ground",
+      "rock"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 85,
+      "defense": 95,
+      "special": 30,
+      "speed": 25
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "doubleedge",
+      "earthquake",
+      "fireblast",
+      "furyattack",
+      "hornattack",
+      "leer",
+      "mimic",
+      "rage",
+      "rest",
+      "rockslide",
+      "skullbash",
+      "stomp",
+      "strength",
+      "substitute",
+      "tailwhip",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic"
+    ]
+  },
+  {
+    "id": "rhydon",
+    "types": [
+      "ground",
+      "rock"
+    ],
+    "base_stats": {
+      "hp": 105,
+      "attack": 130,
+      "defense": 120,
+      "special": 45,
+      "speed": 40
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "counter",
+      "doubleedge",
+      "earthquake",
+      "fireblast",
+      "furyattack",
+      "hornattack",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "payday",
+      "rage",
+      "rest",
+      "rockslide",
+      "seismictoss",
+      "skullbash",
+      "stomp",
+      "strength",
+      "submission",
+      "substitute",
+      "surf",
+      "tailwhip",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "chansey",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 250,
+      "attack": 5,
+      "defense": 5,
+      "special": 105,
+      "speed": 50
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "counter",
+      "defensecurl",
+      "doubleedge",
+      "doubleslap",
+      "eggbomb",
+      "fireblast",
+      "flash",
+      "growl",
+      "hyperbeam",
+      "icebeam",
+      "lightscreen",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "pound",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "sing",
+      "skullbash",
+      "softboiled",
+      "solarbeam",
+      "strength",
+      "submission",
+      "substitute",
+      "tailwhip",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic",
+      "triattack",
+      "watergun"
+    ]
+  },
+  {
+    "id": "tangela",
+    "types": [
+      "grass"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 55,
+      "defense": 115,
+      "special": 100,
+      "speed": 60
+    },
+    "learnset": [
+      "absorb",
+      "bide",
+      "bind",
+      "bodyslam",
+      "constrict",
+      "cut",
+      "doubleedge",
+      "growth",
+      "hyperbeam",
+      "megadrain",
+      "mimic",
+      "poisonpowder",
+      "rage",
+      "rest",
+      "skullbash",
+      "slam",
+      "sleeppowder",
+      "solarbeam",
+      "stunspore",
+      "substitute",
+      "swordsdance",
+      "takedown",
+      "toxic",
+      "vinewhip"
+    ]
+  },
+  {
+    "id": "kangaskhan",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 105,
+      "attack": 95,
+      "defense": 80,
+      "special": 40,
+      "speed": 90
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "cometpunch",
+      "counter",
+      "dizzypunch",
+      "doubleedge",
+      "earthquake",
+      "fireblast",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "megakick",
+      "megapunch",
+      "mimic",
+      "rage",
+      "rest",
+      "rockslide",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "surf",
+      "tailwhip",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "horsea",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 40,
+      "defense": 70,
+      "special": 70,
+      "speed": 60
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "blizzard",
+      "bubble",
+      "bubblebeam",
+      "doubleedge",
+      "hydropump",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "rest",
+      "skullbash",
+      "smokescreen",
+      "substitute",
+      "surf",
+      "swift",
+      "takedown",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "seadra",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 65,
+      "defense": 95,
+      "special": 95,
+      "speed": 85
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "blizzard",
+      "bubble",
+      "bubblebeam",
+      "doubleedge",
+      "hydropump",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "rest",
+      "skullbash",
+      "smokescreen",
+      "substitute",
+      "surf",
+      "swift",
+      "takedown",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "goldeen",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 67,
+      "defense": 60,
+      "special": 50,
+      "speed": 63
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "blizzard",
+      "bubblebeam",
+      "doubleedge",
+      "furyattack",
+      "hornattack",
+      "icebeam",
+      "mimic",
+      "peck",
+      "rage",
+      "rest",
+      "skullbash",
+      "substitute",
+      "supersonic",
+      "surf",
+      "swift",
+      "tailwhip",
+      "takedown",
+      "toxic",
+      "waterfall",
+      "watergun"
+    ]
+  },
+  {
+    "id": "seaking",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 92,
+      "defense": 65,
+      "special": 80,
+      "speed": 68
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "blizzard",
+      "bubblebeam",
+      "doubleedge",
+      "furyattack",
+      "hornattack",
+      "hyperbeam",
+      "icebeam",
+      "mimic",
+      "peck",
+      "rage",
+      "rest",
+      "skullbash",
+      "substitute",
+      "supersonic",
+      "surf",
+      "swift",
+      "tailwhip",
+      "takedown",
+      "toxic",
+      "waterfall",
+      "watergun"
+    ]
+  },
+  {
+    "id": "staryu",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 45,
+      "defense": 55,
+      "special": 70,
+      "speed": 85
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bubblebeam",
+      "doubleedge",
+      "flash",
+      "harden",
+      "hydropump",
+      "icebeam",
+      "lightscreen",
+      "mimic",
+      "psychic",
+      "psywave",
+      "rage",
+      "recover",
+      "reflect",
+      "rest",
+      "skullbash",
+      "substitute",
+      "surf",
+      "swift",
+      "tackle",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic",
+      "triattack",
+      "watergun"
+    ]
+  },
+  {
+    "id": "starmie",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 75,
+      "defense": 85,
+      "special": 100,
+      "speed": 115
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bubblebeam",
+      "doubleedge",
+      "flash",
+      "harden",
+      "hydropump",
+      "hyperbeam",
+      "icebeam",
+      "lightscreen",
+      "mimic",
+      "psychic",
+      "psywave",
+      "rage",
+      "recover",
+      "reflect",
+      "rest",
+      "skullbash",
+      "substitute",
+      "surf",
+      "swift",
+      "tackle",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic",
+      "triattack",
+      "watergun"
+    ]
+  },
+  {
+    "id": "mrmime",
+    "types": [
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 65,
+      "special": 100,
+      "speed": 90
+    },
+    "learnset": [
+      "barrier",
+      "bide",
+      "bodyslam",
+      "confusion",
+      "counter",
+      "doubleedge",
+      "doubleslap",
+      "flash",
+      "hyperbeam",
+      "lightscreen",
+      "meditate",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "solarbeam",
+      "submission",
+      "substitute",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic"
+    ]
+  },
+  {
+    "id": "scyther",
+    "types": [
+      "bug",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 80,
+      "special": 55,
+      "speed": 105
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "cut",
+      "doubleedge",
+      "focusenergy",
+      "hyperbeam",
+      "leer",
+      "mimic",
+      "quickattack",
+      "rage",
+      "rest",
+      "skullbash",
+      "slash",
+      "substitute",
+      "swift",
+      "swordsdance",
+      "takedown",
+      "toxic",
+      "wingattack"
+    ]
+  },
+  {
+    "id": "jynx",
+    "types": [
+      "ice",
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 50,
+      "defense": 35,
+      "special": 95,
+      "speed": 95
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "counter",
+      "doubleedge",
+      "doubleslap",
+      "hyperbeam",
+      "icebeam",
+      "icepunch",
+      "lick",
+      "lovelykiss",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "pound",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "submission",
+      "substitute",
+      "takedown",
+      "teleport",
+      "thrash",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "electabuzz",
+    "types": [
+      "electric"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 83,
+      "defense": 57,
+      "special": 85,
+      "speed": 105
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "counter",
+      "doubleedge",
+      "flash",
+      "hyperbeam",
+      "leer",
+      "lightscreen",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "psychic",
+      "psywave",
+      "quickattack",
+      "rage",
+      "reflect",
+      "rest",
+      "screech",
+      "seismictoss",
+      "skullbash",
+      "strength",
+      "submission",
+      "substitute",
+      "swift",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thunderpunch",
+      "thundershock",
+      "thunderwave",
+      "toxic"
+    ]
+  },
+  {
+    "id": "magmar",
+    "types": [
+      "fire"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 95,
+      "defense": 57,
+      "special": 85,
+      "speed": 93
+    },
+    "learnset": [
+      "bide",
+      "bodyslam",
+      "confuseray",
+      "counter",
+      "doubleedge",
+      "ember",
+      "fireblast",
+      "firepunch",
+      "flamethrower",
+      "hyperbeam",
+      "leer",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "psychic",
+      "psywave",
+      "rage",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "smog",
+      "smokescreen",
+      "strength",
+      "submission",
+      "substitute",
+      "takedown",
+      "teleport",
+      "toxic"
+    ]
+  },
+  {
+    "id": "pinsir",
+    "types": [
+      "bug"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 125,
+      "defense": 100,
+      "special": 55,
+      "speed": 85
+    },
+    "learnset": [
+      "bide",
+      "bind",
+      "bodyslam",
+      "cut",
+      "doubleedge",
+      "focusenergy",
+      "harden",
+      "hyperbeam",
+      "mimic",
+      "rage",
+      "rest",
+      "seismictoss",
+      "slash",
+      "strength",
+      "submission",
+      "substitute",
+      "swordsdance",
+      "takedown",
+      "toxic",
+      "visegrip"
+    ]
+  },
+  {
+    "id": "tauros",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 95,
+      "special": 70,
+      "speed": 110
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "doubleedge",
+      "earthquake",
+      "fireblast",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "rest",
+      "skullbash",
+      "stomp",
+      "strength",
+      "substitute",
+      "tackle",
+      "tailwhip",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic"
+    ]
+  },
+  {
+    "id": "magikarp",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "attack": 10,
+      "defense": 55,
+      "special": 20,
+      "speed": 80
+    },
+    "learnset": [
+      "splash",
+      "tackle"
+    ]
+  },
+  {
+    "id": "gyarados",
+    "types": [
+      "water",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 125,
+      "defense": 79,
+      "special": 100,
+      "speed": 81
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "dragonrage",
+      "fireblast",
+      "hydropump",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "skullbash",
+      "splash",
+      "strength",
+      "substitute",
+      "surf",
+      "tackle",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "lapras",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "base_stats": {
+      "hp": 130,
+      "attack": 85,
+      "defense": 80,
+      "special": 95,
+      "speed": 60
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "confuseray",
+      "doubleedge",
+      "dragonrage",
+      "growl",
+      "hydropump",
+      "hyperbeam",
+      "icebeam",
+      "mimic",
+      "mist",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "sing",
+      "skullbash",
+      "solarbeam",
+      "strength",
+      "substitute",
+      "surf",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "ditto",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 48,
+      "attack": 48,
+      "defense": 48,
+      "special": 48,
+      "speed": 48
+    },
+    "learnset": [
+      "transform"
+    ]
+  },
+  {
+    "id": "eevee",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 50,
+      "special": 65,
+      "speed": 55
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "bodyslam",
+      "doubleedge",
+      "focusenergy",
+      "growl",
+      "mimic",
+      "quickattack",
+      "rage",
+      "reflect",
+      "rest",
+      "sandattack",
+      "skullbash",
+      "substitute",
+      "swift",
+      "tackle",
+      "tailwhip",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "vaporeon",
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 130,
+      "attack": 65,
+      "defense": 60,
+      "special": 110,
+      "speed": 65
+    },
+    "learnset": [
+      "acidarmor",
+      "aurorabeam",
+      "bide",
+      "bite",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "focusenergy",
+      "growl",
+      "haze",
+      "hydropump",
+      "hyperbeam",
+      "icebeam",
+      "mimic",
+      "mist",
+      "quickattack",
+      "rage",
+      "reflect",
+      "rest",
+      "sandattack",
+      "skullbash",
+      "substitute",
+      "surf",
+      "swift",
+      "tackle",
+      "tailwhip",
+      "takedown",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "jolteon",
+    "types": [
+      "electric"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 60,
+      "special": 110,
+      "speed": 130
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "bite",
+      "bodyslam",
+      "doubleedge",
+      "doublekick",
+      "flash",
+      "focusenergy",
+      "growl",
+      "hyperbeam",
+      "mimic",
+      "pinmissile",
+      "quickattack",
+      "rage",
+      "reflect",
+      "rest",
+      "sandattack",
+      "skullbash",
+      "substitute",
+      "swift",
+      "tackle",
+      "tailwhip",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "thundershock",
+      "thunderwave",
+      "toxic"
+    ]
+  },
+  {
+    "id": "flareon",
+    "types": [
+      "fire"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 130,
+      "defense": 60,
+      "special": 110,
+      "speed": 65
+    },
+    "learnset": [
+      "bide",
+      "bite",
+      "bodyslam",
+      "doubleedge",
+      "ember",
+      "fireblast",
+      "firespin",
+      "flamethrower",
+      "focusenergy",
+      "growl",
+      "hyperbeam",
+      "leer",
+      "mimic",
+      "quickattack",
+      "rage",
+      "reflect",
+      "rest",
+      "sandattack",
+      "skullbash",
+      "smog",
+      "substitute",
+      "swift",
+      "tackle",
+      "tailwhip",
+      "takedown",
+      "toxic"
+    ]
+  },
+  {
+    "id": "porygon",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 70,
+      "special": 75,
+      "speed": 40
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "blizzard",
+      "conversion",
+      "doubleedge",
+      "flash",
+      "hyperbeam",
+      "icebeam",
+      "mimic",
+      "psybeam",
+      "psychic",
+      "psywave",
+      "rage",
+      "recover",
+      "reflect",
+      "rest",
+      "sharpen",
+      "skullbash",
+      "substitute",
+      "swift",
+      "tackle",
+      "takedown",
+      "teleport",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic",
+      "triattack"
+    ]
+  },
+  {
+    "id": "omanyte",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 40,
+      "defense": 100,
+      "special": 90,
+      "speed": 35
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "hornattack",
+      "hydropump",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "spikecannon",
+      "substitute",
+      "surf",
+      "takedown",
+      "toxic",
+      "watergun",
+      "withdraw"
+    ]
+  },
+  {
+    "id": "omastar",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 60,
+      "defense": 125,
+      "special": 115,
+      "speed": 55
+    },
+    "learnset": [
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "hornattack",
+      "hydropump",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "seismictoss",
+      "skullbash",
+      "spikecannon",
+      "submission",
+      "substitute",
+      "surf",
+      "takedown",
+      "toxic",
+      "watergun",
+      "withdraw"
+    ]
+  },
+  {
+    "id": "kabuto",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 80,
+      "defense": 90,
+      "special": 45,
+      "speed": 55
+    },
+    "learnset": [
+      "absorb",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "harden",
+      "hydropump",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "scratch",
+      "slash",
+      "substitute",
+      "surf",
+      "takedown",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "kabutops",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 115,
+      "defense": 105,
+      "special": 70,
+      "speed": 80
+    },
+    "learnset": [
+      "absorb",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "cut",
+      "doubleedge",
+      "harden",
+      "hydropump",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "megakick",
+      "mimic",
+      "rage",
+      "razorwind",
+      "reflect",
+      "rest",
+      "scratch",
+      "seismictoss",
+      "skullbash",
+      "slash",
+      "submission",
+      "substitute",
+      "surf",
+      "swordsdance",
+      "takedown",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "aerodactyl",
+    "types": [
+      "rock",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 105,
+      "defense": 65,
+      "special": 60,
+      "speed": 130
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "bite",
+      "doubleedge",
+      "dragonrage",
+      "fireblast",
+      "hyperbeam",
+      "mimic",
+      "rage",
+      "razorwind",
+      "reflect",
+      "rest",
+      "skyattack",
+      "substitute",
+      "supersonic",
+      "swift",
+      "takedown",
+      "toxic",
+      "whirlwind",
+      "wingattack"
+    ]
+  },
+  {
+    "id": "snorlax",
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 160,
+      "attack": 110,
+      "defense": 65,
+      "special": 65,
+      "speed": 30
+    },
+    "learnset": [
+      "amnesia",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "counter",
+      "doubleedge",
+      "earthquake",
+      "fireblast",
+      "harden",
+      "headbutt",
+      "hyperbeam",
+      "icebeam",
+      "megakick",
+      "megapunch",
+      "metronome",
+      "mimic",
+      "payday",
+      "psychic",
+      "psywave",
+      "rage",
+      "reflect",
+      "rest",
+      "rockslide",
+      "seismictoss",
+      "selfdestruct",
+      "skullbash",
+      "solarbeam",
+      "strength",
+      "submission",
+      "substitute",
+      "surf",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "toxic",
+      "watergun"
+    ]
+  },
+  {
+    "id": "articuno",
+    "types": [
+      "ice",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 85,
+      "defense": 100,
+      "special": 125,
+      "speed": 85
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "blizzard",
+      "bubblebeam",
+      "doubleedge",
+      "hyperbeam",
+      "icebeam",
+      "mimic",
+      "mist",
+      "peck",
+      "rage",
+      "razorwind",
+      "reflect",
+      "rest",
+      "skyattack",
+      "substitute",
+      "swift",
+      "takedown",
+      "toxic",
+      "watergun",
+      "whirlwind"
+    ]
+  },
+  {
+    "id": "zapdos",
+    "types": [
+      "electric",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 90,
+      "defense": 85,
+      "special": 125,
+      "speed": 100
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "doubleedge",
+      "drillpeck",
+      "flash",
+      "hyperbeam",
+      "lightscreen",
+      "mimic",
+      "rage",
+      "razorwind",
+      "reflect",
+      "rest",
+      "skyattack",
+      "substitute",
+      "swift",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "thundershock",
+      "thunderwave",
+      "toxic",
+      "whirlwind"
+    ]
+  },
+  {
+    "id": "moltres",
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 90,
+      "special": 125,
+      "speed": 90
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "doubleedge",
+      "fireblast",
+      "firespin",
+      "hyperbeam",
+      "leer",
+      "mimic",
+      "peck",
+      "rage",
+      "razorwind",
+      "reflect",
+      "rest",
+      "skyattack",
+      "substitute",
+      "swift",
+      "takedown",
+      "toxic",
+      "whirlwind"
+    ]
+  },
+  {
+    "id": "dratini",
+    "types": [
+      "dragon"
+    ],
+    "base_stats": {
+      "hp": 41,
+      "attack": 64,
+      "defense": 45,
+      "special": 50,
+      "speed": 50
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "dragonrage",
+      "fireblast",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "skullbash",
+      "slam",
+      "substitute",
+      "surf",
+      "swift",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic",
+      "watergun",
+      "wrap"
+    ]
+  },
+  {
+    "id": "dragonair",
+    "types": [
+      "dragon"
+    ],
+    "base_stats": {
+      "hp": 61,
+      "attack": 84,
+      "defense": 65,
+      "special": 70,
+      "speed": 70
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "dragonrage",
+      "fireblast",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "reflect",
+      "rest",
+      "skullbash",
+      "slam",
+      "substitute",
+      "surf",
+      "swift",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic",
+      "watergun",
+      "wrap"
+    ]
+  },
+  {
+    "id": "dragonite",
+    "types": [
+      "dragon",
+      "flying"
+    ],
+    "base_stats": {
+      "hp": 91,
+      "attack": 134,
+      "defense": 95,
+      "special": 100,
+      "speed": 80
+    },
+    "learnset": [
+      "agility",
+      "bide",
+      "blizzard",
+      "bodyslam",
+      "bubblebeam",
+      "doubleedge",
+      "dragonrage",
+      "fireblast",
+      "hyperbeam",
+      "icebeam",
+      "leer",
+      "mimic",
+      "rage",
+      "razorwind",
+      "reflect",
+      "rest",
+      "skullbash",
+      "slam",
+      "strength",
+      "substitute",
+      "surf",
+      "swift",
+      "takedown",
+      "thunder",
+      "thunderbolt",
+      "thunderwave",
+      "toxic",
+      "watergun",
+      "wrap"
+    ]
+  }
+]

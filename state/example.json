@@ -1,0 +1,235 @@
+{
+  "turn": 7,
+  "decision_id": 8,
+  "own_team": {
+    "active": "own_1",
+    "pokemon": [
+      {
+        "id": "own_1",
+        "species": "alakazam",
+        "level": 100,
+        "hp": 240,
+        "max_hp": 313,
+        "stats": {
+          "attack": 198,
+          "defense": 188,
+          "special": 368,
+          "speed": 338
+        },
+        "status": null,
+        "boosts": {},
+        "volatile_conditions": [],
+        "moves": [
+          {"id": "psychic", "pp": 14, "max_pp": 16},
+          {"id": "recover", "pp": 32, "max_pp": 32},
+          {"id": "thunderwave", "pp": 31, "max_pp": 32},
+          {"id": "seismictoss", "pp": 32, "max_pp": 32}
+        ]
+      },
+      {
+        "id": "own_2",
+        "species": "chansey",
+        "level": 100,
+        "hp": 703,
+        "max_hp": 703,
+        "stats": {
+          "attack": 108,
+          "defense": 108,
+          "special": 308,
+          "speed": 198
+        },
+        "status": null,
+        "boosts": {},
+        "volatile_conditions": [],
+        "moves": [
+          {"id": "softboiled", "pp": 16, "max_pp": 16},
+          {"id": "icebeam", "pp": 16, "max_pp": 16},
+          {"id": "thunderbolt", "pp": 24, "max_pp": 24},
+          {"id": "thunderwave", "pp": 32, "max_pp": 32}
+        ]
+      },
+      {
+        "id": "own_3",
+        "species": "snorlax",
+        "level": 100,
+        "hp": 480,
+        "max_hp": 523,
+        "stats": {
+          "attack": 318,
+          "defense": 228,
+          "special": 228,
+          "speed": 158
+        },
+        "status": null,
+        "boosts": {},
+        "volatile_conditions": [],
+        "moves": [
+          {"id": "bodyslam", "pp": 23, "max_pp": 24},
+          {"id": "reflect", "pp": 32, "max_pp": 32},
+          {"id": "rest", "pp": 16, "max_pp": 16},
+          {"id": "earthquake", "pp": 16, "max_pp": 16}
+        ]
+      },
+      {
+        "id": "own_4",
+        "species": "tauros",
+        "level": 100,
+        "hp": 353,
+        "max_hp": 353,
+        "stats": {
+          "attack": 298,
+          "defense": 288,
+          "special": 238,
+          "speed": 318
+        },
+        "status": null,
+        "boosts": {},
+        "volatile_conditions": [],
+        "moves": [
+          {"id": "bodyslam", "pp": 24, "max_pp": 24},
+          {"id": "hyperbeam", "pp": 8, "max_pp": 8},
+          {"id": "blizzard", "pp": 8, "max_pp": 8},
+          {"id": "earthquake", "pp": 16, "max_pp": 16}
+        ]
+      },
+      {
+        "id": "own_5",
+        "species": "exeggutor",
+        "level": 100,
+        "hp": 393,
+        "max_hp": 393,
+        "stats": {
+          "attack": 288,
+          "defense": 268,
+          "special": 348,
+          "speed": 208
+        },
+        "status": null,
+        "boosts": {},
+        "volatile_conditions": [],
+        "moves": [
+          {"id": "sleeppowder", "pp": 24, "max_pp": 24},
+          {"id": "psychic", "pp": 16, "max_pp": 16},
+          {"id": "explosion", "pp": 8, "max_pp": 8},
+          {"id": "megadrain", "pp": 16, "max_pp": 16}
+        ]
+      },
+      {
+        "id": "own_6",
+        "species": "rhydon",
+        "level": 100,
+        "hp": 0,
+        "max_hp": 413,
+        "stats": {
+          "attack": 358,
+          "defense": 338,
+          "special": 188,
+          "speed": 178
+        },
+        "status": null,
+        "boosts": {},
+        "volatile_conditions": [],
+        "moves": [
+          {"id": "earthquake", "pp": 15, "max_pp": 16},
+          {"id": "rockslide", "pp": 16, "max_pp": 16},
+          {"id": "bodyslam", "pp": 24, "max_pp": 24},
+          {"id": "substitute", "pp": 16, "max_pp": 16}
+        ]
+      }
+    ]
+  },
+  "opponent_team": {
+    "active": "opp_1",
+    "team_size": 6,
+    "unrevealed_count": 4,
+    "pokemon": [
+      {
+        "id": "opp_1",
+        "species": "chansey",
+        "level": 100,
+        "hp_percent": 74,
+        "assumed_stats": {
+          "max_hp": 703,
+          "attack": 108,
+          "defense": 108,
+          "special": 308,
+          "speed": 198
+        },
+        "stat_ranges": {
+          "max_hp": {"min": 500, "max": 703},
+          "attack": {"min": 85, "max": 108},
+          "defense": {"min": 45, "max": 108},
+          "special": {"min": 203, "max": 308},
+          "speed": {"min": 154, "max": 198}
+        },
+        "status": "par",
+        "boosts": {
+          "special": -1
+        },
+        "volatile_conditions": [],
+        "revealed_moves": [
+          {"id": "softboiled", "uses_observed": 1},
+          {"id": "icebeam", "uses_observed": 2}
+        ]
+      },
+      {
+        "id": "opp_2",
+        "species": "tauros",
+        "level": 100,
+        "hp_percent": 82,
+        "assumed_stats": {
+          "max_hp": 353,
+          "attack": 298,
+          "defense": 288,
+          "special": 238,
+          "speed": 318
+        },
+        "stat_ranges": {
+          "max_hp": {"min": 260, "max": 353},
+          "attack": {"min": 205, "max": 298},
+          "defense": {"min": 195, "max": 288},
+          "special": {"min": 145, "max": 238},
+          "speed": {"min": 225, "max": 298}
+        },
+        "status": null,
+        "boosts": {},
+        "volatile_conditions": [],
+        "revealed_moves": [
+          {"id": "bodyslam", "uses_observed": 1},
+          {"id": "blizzard", "uses_observed": 1}
+        ]
+      }
+    ]
+  },
+  "recent_events": [
+    {
+      "turn": 5,
+      "events": [
+        "opp_2 switched out",
+        "opp_1 switched in",
+        "own_1 used psychic",
+        "opp_1 HP decreased from 41% to 24%",
+        "opp_1 special decreased by 1 stage"
+      ]
+    },
+    {
+      "turn": 6,
+      "events": [
+        "own_1 used thunderwave",
+        "opp_1 became paralyzed",
+        "opp_1 used softboiled",
+        "opp_1 HP increased from 24% to 74%"
+      ]
+    }
+  ],
+  "available_actions": [
+    {"id": 0, "type": "move", "move": "psychic"},
+    {"id": 1, "type": "move", "move": "recover"},
+    {"id": 2, "type": "move", "move": "thunderwave"},
+    {"id": 3, "type": "move", "move": "seismictoss"},
+    {"id": 4, "type": "switch", "pokemon": "own_2"},
+    {"id": 5, "type": "switch", "pokemon": "own_3"},
+    {"id": 6, "type": "switch", "pokemon": "own_4"},
+    {"id": 7, "type": "switch", "pokemon": "own_5"}
+  ]
+}

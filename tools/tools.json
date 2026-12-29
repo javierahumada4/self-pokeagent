@@ -1,0 +1,272 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "get_pokemon",
+      "description": "Retrieve static Pokémon records (types, base stats and complete legal learnsets).",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "ids": {
+            "type": "array",
+            "description": "Normalized species IDs, e.g. alakazam, chansey.",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "ids"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_moves",
+      "description": "Retrieve structured move records, including runtime-only moves when present. Returns move data and description.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "ids": {
+            "type": "array",
+            "description": "Normalized move IDs, e.g. psychic, thunderwave.",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "ids"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_type_effectiveness",
+      "description": "Calculate the base type-chart multiplier of an attacking type against one or two defensive types. Excludes STAB and move-specific or battle-context exceptions.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "attack_type": {
+            "type": "string",
+            "description": "Attacking type ID.",
+            "enum": [
+              "bug",
+              "dragon",
+              "electric",
+              "fighting",
+              "fire",
+              "flying",
+              "ghost",
+              "grass",
+              "ground",
+              "ice",
+              "normal",
+              "poison",
+              "psychic",
+              "rock",
+              "water"
+            ]
+          },
+          "defender_types": {
+            "type": "array",
+            "description": "One or two current defending type IDs.",
+            "items": {
+              "type": "string",
+              "enum": [
+                "bug",
+                "dragon",
+                "electric",
+                "fighting",
+                "fire",
+                "flying",
+                "ghost",
+                "grass",
+                "ground",
+                "ice",
+                "normal",
+                "poison",
+                "psychic",
+                "rock",
+                "water"
+              ]
+            },
+            "minItems": 1,
+            "maxItems": 2,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "attack_type",
+          "defender_types"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "search_knowledge",
+      "description": "Retrieve relevant original text passages from the fixed Smogon RBY corpus using hybrid semantic and BM25 retrieval. Returns passages with their document and section.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Natural language query about mechanics or competitive knowledge.",
+            "minLength": 1
+          },
+          "top_k": {
+            "type": "integer",
+            "description": "Number of passages to retrieve. Defaults to 3.",
+            "minimum": 1,
+            "default": 3,
+            "maximum": 10
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "calculate_damage",
+      "description": "Calculate single-use damage outcomes for one or more moves using current observed battle state, exact own stats and the opponent's current assumed_stats (not an average over stat_ranges). Include random damage, critical hits and accuracy; KO probabilities are conditional on stated assumptions. Inactive known Pokémon are evaluated as hypothetical switch-ins. No action is executed or recommended.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "attacker_id": {
+            "type": "string",
+            "description": "Known individual Pokémon ID, not a species ID.",
+            "pattern": "^(own|opp)_[1-9][0-9]*$"
+          },
+          "defender_id": {
+            "type": "string",
+            "description": "Known defending individual Pokémon ID, not a species ID.",
+            "pattern": "^(own|opp)_[1-9][0-9]*$"
+          },
+          "moves": {
+            "type": "array",
+            "description": "Normalized damaging move IDs to evaluate. An unrevealed legal opponent move is a hypothesis, not a revealed move.",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "attacker_id",
+          "defender_id",
+          "moves"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "compare_speed",
+      "description": "Compare action order for two known Pokémon and two hypothetical moves, taking priority, assumed speed and observable Gen 1 mechanics into account. Preserve uncertainty and speed ties. No action is executed.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "pokemon_a_id": {
+            "type": "string",
+            "description": "First known individual Pokémon ID.",
+            "pattern": "^(own|opp)_[1-9][0-9]*$"
+          },
+          "pokemon_b_id": {
+            "type": "string",
+            "description": "Second known individual Pokémon ID.",
+            "pattern": "^(own|opp)_[1-9][0-9]*$"
+          },
+          "move_a": {
+            "type": "string",
+            "description": "Normalized move ID for Pokémon A.",
+            "pattern": "^[a-z0-9]+$"
+          },
+          "move_b": {
+            "type": "string",
+            "description": "Normalized move ID for Pokémon B.",
+            "pattern": "^[a-z0-9]+$"
+          }
+        },
+        "required": [
+          "pokemon_a_id",
+          "pokemon_b_id",
+          "move_a",
+          "move_b"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_battle_history",
+      "description": "Return observed events in chronological order for an inclusive turn range of the current battle, without hidden opponent information.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "from_turn": {
+            "type": "integer",
+            "description": "First observed turn, inclusive.",
+            "minimum": 1
+          },
+          "to_turn": {
+            "type": "integer",
+            "description": "Last observed turn, inclusive.",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "from_turn",
+          "to_turn"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "choose_action",
+      "description": "Choose exactly one action from available_actions for the current decision. A successful submission ends the decision and is sent to Showdown; if rejected, return an updated decision or error. This is the only action tool.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "action_id": {
+            "type": "integer",
+            "description": "Action ID from the current available_actions list.",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "action_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+]

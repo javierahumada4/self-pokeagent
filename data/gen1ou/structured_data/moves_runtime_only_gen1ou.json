@@ -1,0 +1,98 @@
+[
+  {
+    "id": "dig",
+    "type": "ground",
+    "category": "physical",
+    "base_power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "high_crit_ratio": false,
+    "description": "This attack charges on the first turn and executes on the second. On the first turn, the user avoids all attacks other than Bide, Swift, and Transform. If the user is fully paralyzed on the second turn, it continues avoiding attacks until it switches out or successfully executes the second turn of this move or Fly.",
+    "runtime_reason": "can_be_invoked_by_metronome"
+  },
+  {
+    "id": "doubleteam",
+    "type": "normal",
+    "category": "status",
+    "base_power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "high_crit_ratio": false,
+    "description": "Raises the user's evasiveness by 1 stage.",
+    "runtime_reason": "can_be_invoked_by_metronome"
+  },
+  {
+    "id": "fissure",
+    "type": "ground",
+    "category": "physical",
+    "base_power": 0,
+    "accuracy": 30,
+    "pp": 5,
+    "priority": 0,
+    "high_crit_ratio": false,
+    "description": "Deals 65535 damage to the target. Fails if the target's Speed is greater than the user's.",
+    "runtime_reason": "can_be_invoked_by_metronome"
+  },
+  {
+    "id": "fly",
+    "type": "flying",
+    "category": "physical",
+    "base_power": 70,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "high_crit_ratio": false,
+    "description": "This attack charges on the first turn and executes on the second. On the first turn, the user avoids all attacks other than Bide, Swift, and Transform. If the user is fully paralyzed on the second turn, it continues avoiding attacks until it switches out or successfully executes the second turn of this move or Dig.",
+    "runtime_reason": "can_be_invoked_by_metronome"
+  },
+  {
+    "id": "guillotine",
+    "type": "normal",
+    "category": "physical",
+    "base_power": 0,
+    "accuracy": 30,
+    "pp": 5,
+    "priority": 0,
+    "high_crit_ratio": false,
+    "description": "Deals 65535 damage to the target. Fails if the target's Speed is greater than the user's.",
+    "runtime_reason": "can_be_invoked_by_metronome"
+  },
+  {
+    "id": "horndrill",
+    "type": "normal",
+    "category": "physical",
+    "base_power": 0,
+    "accuracy": 30,
+    "pp": 5,
+    "priority": 0,
+    "high_crit_ratio": false,
+    "description": "Deals 65535 damage to the target. Fails if the target's Speed is greater than the user's.",
+    "runtime_reason": "can_be_invoked_by_metronome"
+  },
+  {
+    "id": "minimize",
+    "type": "normal",
+    "category": "status",
+    "base_power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "high_crit_ratio": false,
+    "description": "Raises the user's evasiveness by 1 stage.",
+    "runtime_reason": "can_be_invoked_by_metronome"
+  },
+  {
+    "id": "struggle",
+    "type": "normal",
+    "category": "physical",
+    "base_power": 50,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "high_crit_ratio": false,
+    "description": "Deals Normal-type damage. If this move was successful, the user takes damage equal to 1/2 the HP lost by the target, rounded down, but not less than 1 HP. This move is automatically used if none of the user's known moves can be selected.",
+    "runtime_reason": "automatically_used_when_no_move_can_be_selected"
+  }
+]
