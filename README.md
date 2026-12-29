@@ -1,22 +1,22 @@
-Proyecto de investigación sobre **Reasoning Language Models (RLMs), autoentrenamiento, RAG y uso de herramientas**, aplicado al track de combate del [PokéAgent Challenge](https://pokeagentchallenge.com/), inicialmente en el formato **Gen 1 OU** de Pokémon Showdown.
+Project on **Reasoning Language Models (RLMs), self-training, RAG, and tool use**, applied to the battle track of the [PokéAgent Challenge](https://pokeagentchallenge.com/), initially focusing on the **Gen 1 OU** format in Pokémon Showdown.
 
-## Objetivo
+## Objective
 
-Estudiar si un modelo de lenguaje puede mejorar su capacidad de razonamiento y toma de decisiones mediante el entrenamiento sobre sus propias experiencias, sin destilar respuestas ni cadenas de razonamiento de modelos frontera. La hipótesis es que la interacción con un entorno verificable permite superar el rendimiento inicial del mismo modelo.
+Investigate whether a language model can improve its reasoning and decision-making capabilities by training on its own experiences, without distilling responses or reasoning traces from frontier models. The hypothesis is that interaction with a verifiable environment enables the model to surpass its own initial performance.
 
-## Metodología
+## Methodology
 
-1. **Modelo base:** evaluar el modelo inicial como agente de combate.
-2. **Self-SFT:** generar trayectorias de combate con el propio modelo, seleccionar experiencias de acuerdo con resultados verificables y realizar supervised fine-tuning sobre ellas.
-3. **RLVR (GRPO):** continuar el entrenamiento mediante reinforcement learning con recompensas verificables obtenidas del simulador.
-4. **Self-play:** generar experiencias de entrenamiento enfrentando al modelo contra otras instancias de sí mismo y versiones anteriores, permitiendo una mejora progresiva de sus estrategias sin depender de demostraciones externas.
+1. **Base model:** evaluate the initial model as a battle agent.
+2. **Self-SFT:** generate battle trajectories using the model itself, select experiences based on verifiable outcomes, and perform supervised fine-tuning on them.
+3. **RLVR (GRPO):** continue training through reinforcement learning with verifiable rewards obtained from the simulator.
+4. **Self-play:** generate training experiences by having the model compete against other instances of itself and previous versions, enabling progressive improvement of its strategies without relying on external demonstrations.
 
-## Arquitectura del agente
+## Agent Architecture
 
-- **Entorno:** Pokémon Showdown y `poke-env` para observar el combate y ejecutar acciones legales.
-- **Conocimiento estructurado:** JSON obtenidos de Showdown con Pokémon legales, estadísticas base, learnsets, movimientos y efectividades de tipos.
-- **RAG híbrido:** embeddings y BM25 sobre cinco guías de Smogon, recuperando información de mecánicas y estrategia cuando sea necesaria.
-- **Tools:** consultas de conocimiento, cálculo de daño y velocidad, historial y elección de acciones. Se contempla también una herramienta de cálculo de efectos de movimientos.
-- **Estado del combate:** representación JSON de la información observable, con inferencia dinámica de las estadísticas desconocidas del rival a partir del daño y el orden de actuación.
+- **Environment:** Pokémon Showdown and `poke-env` for observing battles and executing legal actions.
+- **Structured knowledge:** JSON files obtained from Showdown containing legal Pokémon, base stats, learnsets, moves, and type matchups.
+- **Hybrid RAG:** embeddings and BM25 over five Smogon guides, retrieving information about game mechanics and strategy when needed.
+- **Tools:** knowledge retrieval, damage and speed calculations, battle history, and action selection.
+- **Battle state:** JSON representation of observable information, with dynamic inference of the opponent's unknown stats based on damage dealt and turn order.
 
-Las herramientas proporcionan información y cálculos; el modelo decide la estrategia.
+The tools provide information and calculations; the model determines the strategy.
