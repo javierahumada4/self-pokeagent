@@ -1,0 +1,2971 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Self-PokeAgent Battle State v1 (draft)",
+  "description": "Player-perspective, pre-decision state. Null means unknown/unavailable, not zero. Calculations may be conditional or incomplete.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0-draft"
+    },
+    "battle_id": {
+      "type": "string"
+    },
+    "format": {
+      "const": "gen1ou"
+    },
+    "generation": {
+      "const": 1
+    },
+    "turn": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "decision_id": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "request": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "phase": {
+          "enum": [
+            "move",
+            "forced_switch",
+            "wait",
+            "ended"
+          ]
+        },
+        "can_switch": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "can_move": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "trapped": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "forced_move": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z0-9]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "disabled_moves": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+$"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "phase",
+        "can_switch",
+        "can_move",
+        "trapped",
+        "forced_move",
+        "disabled_moves"
+      ],
+      "additionalProperties": false
+    },
+    "own_team": {
+      "$ref": "#/$defs/own_team"
+    },
+    "opponent_team": {
+      "$ref": "#/$defs/opp_team"
+    },
+    "battle_conditions": {
+      "type": "object",
+      "properties": {
+        "field_conditions": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/effect"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sleep_clause": {
+          "type": "object",
+          "properties": {
+            "own_inflicted_sleep_target": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^(own|opp)_[1-9][0-9]*$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "opponent_inflicted_sleep_target": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^(own|opp)_[1-9][0-9]*$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "own_can_inflict_sleep": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "opponent_can_inflict_sleep": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "own_inflicted_sleep_target",
+            "opponent_inflicted_sleep_target",
+            "own_can_inflict_sleep",
+            "opponent_can_inflict_sleep"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "field_conditions",
+        "rules",
+        "sleep_clause"
+      ],
+      "additionalProperties": false
+    },
+    "move_data": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/move_data"
+      }
+    },
+    "recent_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "turn": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "events": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/event"
+            }
+          }
+        },
+        "required": [
+          "turn",
+          "events"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "history": {
+      "type": "object",
+      "properties": {
+        "recent_from_turn": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recent_to_turn": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "full_history_available": {
+          "type": "boolean"
+        },
+        "latest_event_id": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "recent_from_turn",
+        "recent_to_turn",
+        "full_history_available",
+        "latest_event_id"
+      ],
+      "additionalProperties": false
+    },
+    "available_actions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/action"
+      }
+    },
+    "calculations": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "complete",
+            "partial",
+            "unavailable"
+          ]
+        },
+        "engine": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scope": {
+          "enum": [
+            "all_known_matchups"
+          ]
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/assumption"
+          }
+        },
+        "matchups": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/matchup"
+          }
+        },
+        "residuals": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/residual"
+          }
+        },
+        "action_previews": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/preview"
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "coverage": {
+          "type": "object",
+          "properties": {
+            "own_moves": {
+              "const": "known_and_runtime_legal"
+            },
+            "opponent_moves": {
+              "const": "revealed_only"
+            },
+            "pairs": {
+              "const": "all_unfainted_known_pairs"
+            },
+            "hypotheses": {
+              "const": "legal_candidates_not_precomputed"
+            }
+          },
+          "required": [
+            "own_moves",
+            "opponent_moves",
+            "pairs",
+            "hypotheses"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "status",
+        "engine",
+        "scope",
+        "assumptions",
+        "matchups",
+        "residuals",
+        "action_previews",
+        "limitations",
+        "coverage"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "battle_id",
+    "format",
+    "generation",
+    "turn",
+    "decision_id",
+    "request",
+    "own_team",
+    "opponent_team",
+    "battle_conditions",
+    "move_data",
+    "recent_events",
+    "history",
+    "available_actions",
+    "calculations"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "range": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "min",
+        "max"
+      ],
+      "additionalProperties": false
+    },
+    "stat_ranges": {
+      "type": "object",
+      "properties": {
+        "max_hp": {
+          "$ref": "#/$defs/range"
+        },
+        "attack": {
+          "$ref": "#/$defs/range"
+        },
+        "defense": {
+          "$ref": "#/$defs/range"
+        },
+        "special": {
+          "$ref": "#/$defs/range"
+        },
+        "speed": {
+          "$ref": "#/$defs/range"
+        }
+      },
+      "required": [
+        "max_hp",
+        "attack",
+        "defense",
+        "special",
+        "speed"
+      ],
+      "additionalProperties": false
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "attack": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "defense": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "special": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "speed": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "attack",
+        "defense",
+        "special",
+        "speed"
+      ],
+      "additionalProperties": false
+    },
+    "effective_stats": {
+      "type": "object",
+      "properties": {
+        "attack": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "defense": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "special": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "speed": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "attack",
+        "defense",
+        "special",
+        "speed"
+      ],
+      "additionalProperties": false
+    },
+    "status_state": {
+      "type": "object",
+      "properties": {
+        "applied_turn": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_pokemon": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(own|opp)_[1-9][0-9]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "self_induced": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "turns_elapsed": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "remaining_turns": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/range"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "counters": {
+          "type": "object",
+          "properties": {
+            "sleep_turns_remaining": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/range"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "toxic_counter": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/range"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "sleep_turns_remaining",
+            "toxic_counter"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "applied_turn",
+        "source",
+        "source_pokemon",
+        "self_induced",
+        "turns_elapsed",
+        "remaining_turns",
+        "counters"
+      ],
+      "additionalProperties": false
+    },
+    "stat_modifiers": {
+      "type": "object",
+      "properties": {
+        "burn_attack_applications": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "paralysis_speed_applications": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "effective_history_known": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "burn_attack_applications",
+        "paralysis_speed_applications",
+        "effective_history_known",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "effect": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "source_pokemon": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(own|opp)_[1-9][0-9]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "target_pokemon": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(own|opp)_[1-9][0-9]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "started_turn": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "remaining_turns": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/range"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "parameters": {
+          "type": "object",
+          "description": "Effect-specific public/inferred parameters: e.g. hp_range, locked_move_id, stored_damage_range, blocked_action_types; values must never use private rival information."
+        }
+      },
+      "required": [
+        "id",
+        "source_pokemon",
+        "target_pokemon",
+        "started_turn",
+        "remaining_turns",
+        "parameters"
+      ],
+      "additionalProperties": false
+    },
+    "last_move": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "turn": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "target_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(own|opp)_[1-9][0-9]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "outcome": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "turn",
+        "target_id",
+        "outcome"
+      ],
+      "additionalProperties": false
+    },
+    "own_move": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "pp": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max_pp": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "disabled": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "last_used_turn": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "pp",
+        "max_pp",
+        "disabled",
+        "last_used_turn"
+      ],
+      "additionalProperties": false
+    },
+    "opp_move": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "uses_observed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pp_spends_observed": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "max_pp_range": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/range"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "remaining_pp_range": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/range"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "last_used_turn": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revelation": {
+          "enum": [
+            "moveset_confirmed",
+            "executed_only",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "uses_observed",
+        "pp_spends_observed",
+        "max_pp_range",
+        "remaining_pp_range",
+        "last_used_turn",
+        "revelation"
+      ],
+      "additionalProperties": false
+    },
+    "own_pokemon": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(own|opp)_[1-9][0-9]*$"
+        },
+        "species": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "level": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "base_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "current_types": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "base_stats": {
+          "type": "object",
+          "properties": {
+            "hp": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "attack": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "defense": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "special": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "speed": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "hp",
+            "attack",
+            "defense",
+            "special",
+            "speed"
+          ],
+          "additionalProperties": false
+        },
+        "fainted": {
+          "type": "boolean"
+        },
+        "status": {
+          "anyOf": [
+            {
+              "enum": [
+                "brn",
+                "par",
+                "slp",
+                "frz",
+                "psn",
+                "tox"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status_state": {
+          "$ref": "#/$defs/status_state"
+        },
+        "boosts": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "attack": {
+                  "type": "integer",
+                  "minimum": -6,
+                  "maximum": 6
+                },
+                "defense": {
+                  "type": "integer",
+                  "minimum": -6,
+                  "maximum": 6
+                },
+                "special": {
+                  "type": "integer",
+                  "minimum": -6,
+                  "maximum": 6
+                },
+                "speed": {
+                  "type": "integer",
+                  "minimum": -6,
+                  "maximum": 6
+                },
+                "accuracy": {
+                  "type": "integer",
+                  "minimum": -6,
+                  "maximum": 6
+                },
+                "evasion": {
+                  "type": "integer",
+                  "minimum": -6,
+                  "maximum": 6
+                }
+              },
+              "required": [
+                "attack",
+                "defense",
+                "special",
+                "speed",
+                "accuracy",
+                "evasion"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "volatile_conditions": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/effect"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stat_modifiers": {
+          "$ref": "#/$defs/stat_modifiers"
+        },
+        "last_move": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/last_move"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "last_seen_turn": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "turns_active": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hp": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max_hp": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "hp_percent": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "stats": {
+          "$ref": "#/$defs/stats"
+        },
+        "effective_stats": {
+          "$ref": "#/$defs/effective_stats"
+        },
+        "moves": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/own_move"
+          }
+        },
+        "current_species": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z0-9]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "transformed_into": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(own|opp)_[1-9][0-9]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "original_moves_when_transformed": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/own_move"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "original_stats_when_transformed": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/stats"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "species",
+        "level",
+        "base_types",
+        "current_types",
+        "base_stats",
+        "fainted",
+        "status",
+        "status_state",
+        "boosts",
+        "volatile_conditions",
+        "stat_modifiers",
+        "last_move",
+        "last_seen_turn",
+        "turns_active",
+        "hp",
+        "max_hp",
+        "hp_percent",
+        "stats",
+        "effective_stats",
+        "moves",
+        "current_species",
+        "transformed_into",
+        "original_moves_when_transformed",
+        "original_stats_when_transformed"
+      ],
+      "additionalProperties": false
+    },
+    "opp_pokemon": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(own|opp)_[1-9][0-9]*$"
+        },
+        "species": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "level": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "base_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "current_types": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "base_stats": {
+          "type": "object",
+          "properties": {
+            "hp": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "attack": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "defense": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "special": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "speed": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "hp",
+            "attack",
+            "defense",
+            "special",
+            "speed"
+          ],
+          "additionalProperties": false
+        },
+        "fainted": {
+          "type": "boolean"
+        },
+        "status": {
+          "anyOf": [
+            {
+              "enum": [
+                "brn",
+                "par",
+                "slp",
+                "frz",
+                "psn",
+                "tox"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status_state": {
+          "$ref": "#/$defs/status_state"
+        },
+        "boosts": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "attack": {
+                  "type": "integer",
+                  "minimum": -6,
+                  "maximum": 6
+                },
+                "defense": {
+                  "type": "integer",
+                  "minimum": -6,
+                  "maximum": 6
+                },
+                "special": {
+                  "type": "integer",
+                  "minimum": -6,
+                  "maximum": 6
+                },
+                "speed": {
+                  "type": "integer",
+                  "minimum": -6,
+                  "maximum": 6
+                },
+                "accuracy": {
+                  "type": "integer",
+                  "minimum": -6,
+                  "maximum": 6
+                },
+                "evasion": {
+                  "type": "integer",
+                  "minimum": -6,
+                  "maximum": 6
+                }
+              },
+              "required": [
+                "attack",
+                "defense",
+                "special",
+                "speed",
+                "accuracy",
+                "evasion"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "volatile_conditions": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/effect"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stat_modifiers": {
+          "$ref": "#/$defs/stat_modifiers"
+        },
+        "last_move": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/last_move"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "last_seen_turn": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "turns_active": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hp_percent": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hp_display": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "numerator": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "denominator": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "required": [
+                "numerator",
+                "denominator"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hp_range_under_assumed_stats": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/range"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "assumed_stats": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "max_hp": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "attack": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "defense": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "special": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "speed": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "max_hp",
+                "attack",
+                "defense",
+                "special",
+                "speed"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stat_ranges": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/stat_ranges"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "effective_stats_assumed": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/effective_stats"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "effective_stat_ranges": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "attack": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/$defs/range"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "defense": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/$defs/range"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "special": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/$defs/range"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "speed": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/$defs/range"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "attack",
+                "defense",
+                "special",
+                "speed"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "assumption_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "inference_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "revealed_moves": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/opp_move"
+          }
+        },
+        "unknown_moveset_slots": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/range"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "legal_unrevealed_move_ids": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+$"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "current_species": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z0-9]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "transformed_into": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(own|opp)_[1-9][0-9]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "possible_hp_range": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/range"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "species",
+        "level",
+        "base_types",
+        "current_types",
+        "base_stats",
+        "fainted",
+        "status",
+        "status_state",
+        "boosts",
+        "volatile_conditions",
+        "stat_modifiers",
+        "last_move",
+        "last_seen_turn",
+        "turns_active",
+        "hp_percent",
+        "hp_display",
+        "hp_range_under_assumed_stats",
+        "assumed_stats",
+        "stat_ranges",
+        "effective_stats_assumed",
+        "effective_stat_ranges",
+        "assumption_id",
+        "inference_evidence",
+        "revealed_moves",
+        "unknown_moveset_slots",
+        "legal_unrevealed_move_ids",
+        "current_species",
+        "transformed_into",
+        "possible_hp_range"
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "damage",
+            "turn_order",
+            "hp_change",
+            "status_effect",
+            "move_reveal",
+            "other"
+          ]
+        },
+        "event_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "affected_stats": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "event_ids",
+        "affected_stats",
+        "description"
+      ],
+      "additionalProperties": false
+    },
+    "team_counts": {
+      "type": "object",
+      "properties": {
+        "team_size": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revealed_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unrevealed_count": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fainted_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "alive_count_range": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/range"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "team_size",
+        "revealed_count",
+        "unrevealed_count",
+        "fainted_count",
+        "alive_count_range"
+      ],
+      "additionalProperties": false
+    },
+    "own_team": {
+      "type": "object",
+      "properties": {
+        "active": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(own|opp)_[1-9][0-9]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "counts": {
+          "$ref": "#/$defs/team_counts"
+        },
+        "side_conditions": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/effect"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pokemon": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/own_pokemon"
+          }
+        }
+      },
+      "required": [
+        "active",
+        "counts",
+        "side_conditions",
+        "pokemon"
+      ],
+      "additionalProperties": false
+    },
+    "opp_team": {
+      "type": "object",
+      "properties": {
+        "active": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(own|opp)_[1-9][0-9]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "counts": {
+          "$ref": "#/$defs/team_counts"
+        },
+        "side_conditions": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/effect"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pokemon": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/opp_pokemon"
+          }
+        }
+      },
+      "required": [
+        "active",
+        "counts",
+        "side_conditions",
+        "pokemon"
+      ],
+      "additionalProperties": false
+    },
+    "move_data": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "type": {
+          "type": "string"
+        },
+        "category": {
+          "enum": [
+            "physical",
+            "special",
+            "status"
+          ]
+        },
+        "base_power": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "accuracy": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pp": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "priority": {
+          "type": "integer"
+        },
+        "high_crit_ratio": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "category",
+        "base_power",
+        "accuracy",
+        "pp",
+        "priority",
+        "high_crit_ratio"
+      ],
+      "additionalProperties": false
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "kind": {
+          "enum": [
+            "move",
+            "switch",
+            "hp_change",
+            "status",
+            "boost",
+            "volatile",
+            "side_condition",
+            "field_condition",
+            "miss",
+            "critical",
+            "immune",
+            "effectiveness",
+            "fail",
+            "faint",
+            "cant_act",
+            "turn_order",
+            "other"
+          ]
+        },
+        "actor_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(own|opp)_[1-9][0-9]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "target_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(own|opp)_[1-9][0-9]*$"
+          }
+        },
+        "move_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z0-9]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "data": {
+          "type": "object",
+          "description": "Structured public payload by event kind, including before/after, reason, reported units, etc."
+        }
+      },
+      "required": [
+        "event_id",
+        "kind",
+        "actor_id",
+        "target_ids",
+        "move_id",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    "assumption": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "pokemon_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(own|opp)_[1-9][0-9]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "basis": {
+          "type": "string"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "pokemon_id",
+        "basis",
+        "evidence_ids",
+        "limitations"
+      ],
+      "additionalProperties": false
+    },
+    "distribution": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mean": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "outcomes": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "hp": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "p": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                },
+                "required": [
+                  "hp",
+                  "p"
+                ],
+                "additionalProperties": false
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "min",
+        "max",
+        "mean"
+      ],
+      "additionalProperties": false
+    },
+    "damage": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "state": {
+              "enum": [
+                "computed",
+                "estimated"
+              ]
+            },
+            "method": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "formula",
+                    "fixed",
+                    "multi_hit",
+                    "ohko",
+                    "counter",
+                    "other"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "normal_on_hit": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/distribution"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "critical_on_hit": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/distribution"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "conditional_on_hit": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/distribution"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "expected_raw_hp_per_attempt": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "expected_hp_loss_per_attempt": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "ko_probability_given_hit": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "ko_probability_per_attempt": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "ko_probability_range_per_attempt": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "min": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "max": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    }
+                  },
+                  "required": [
+                    "min",
+                    "max"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "repeat_ko": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "uses": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "probability": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                },
+                "required": [
+                  "uses",
+                  "probability"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "repeat_ko_assumptions": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "limitations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "damage_target": {
+              "enum": [
+                "pokemon",
+                "substitute",
+                "none",
+                "unknown"
+              ]
+            },
+            "hp_loss_percent_on_hit": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/range"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "expected_hp_loss_percent_per_attempt": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "substitute_break_probability_per_attempt": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "state",
+            "method",
+            "normal_on_hit",
+            "critical_on_hit",
+            "conditional_on_hit",
+            "expected_raw_hp_per_attempt",
+            "expected_hp_loss_per_attempt",
+            "ko_probability_given_hit",
+            "ko_probability_per_attempt",
+            "ko_probability_range_per_attempt",
+            "repeat_ko",
+            "repeat_ko_assumptions",
+            "limitations",
+            "damage_target",
+            "hp_loss_percent_on_hit",
+            "expected_hp_loss_percent_per_attempt",
+            "substitute_break_probability_per_attempt"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "unsupported",
+                "not_applicable"
+              ]
+            },
+            "reason": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "state",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "effect_outcome": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "target": {
+          "enum": [
+            "user",
+            "target",
+            "field",
+            "side"
+          ]
+        },
+        "probability_per_attempt": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "applicability": {
+          "enum": [
+            "possible",
+            "blocked",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "hp_change": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/range"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stat_changes": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "target",
+        "probability_per_attempt",
+        "applicability",
+        "hp_change",
+        "stat_changes",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "move_preview": {
+      "type": "object",
+      "properties": {
+        "move": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "provenance": {
+          "enum": [
+            "own_moveset",
+            "opponent_revealed",
+            "opponent_observed_execution",
+            "opponent_hypothesis",
+            "runtime_only"
+          ]
+        },
+        "type_chart_multiplier": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stab_multiplier": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "effective_immunity": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "priority": {
+          "type": "integer"
+        },
+        "execution_probability": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hit_probability_given_execution": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "critical_probability_given_hit": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "damage": {
+          "$ref": "#/$defs/damage"
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/effect_outcome"
+          }
+        },
+        "flags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "effects_state": {
+          "enum": [
+            "computed",
+            "estimated",
+            "unsupported",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "selectable_now": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "move",
+        "provenance",
+        "type_chart_multiplier",
+        "stab_multiplier",
+        "effective_immunity",
+        "priority",
+        "selectable_now",
+        "execution_probability",
+        "hit_probability_given_execution",
+        "critical_probability_given_hit",
+        "damage",
+        "effects",
+        "flags",
+        "effects_state"
+      ],
+      "additionalProperties": false
+    },
+    "order": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "enum": [
+            "computed",
+            "estimated",
+            "unsupported",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "relation": {
+          "enum": [
+            "own_first",
+            "opponent_first",
+            "tie",
+            "uncertain",
+            "not_applicable"
+          ]
+        },
+        "own_speed": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "opponent_speed_assumed": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "opponent_speed_range": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/range"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "own_moves_first_probability": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "basis": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "state",
+        "relation",
+        "own_speed",
+        "opponent_speed_assumed",
+        "opponent_speed_range",
+        "own_moves_first_probability",
+        "basis"
+      ],
+      "additionalProperties": false
+    },
+    "move_order": {
+      "type": "object",
+      "properties": {
+        "own_move": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "opponent_move": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "first": {
+          "enum": [
+            "own",
+            "opponent",
+            "tie",
+            "uncertain"
+          ]
+        },
+        "p_own_first": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "basis": {
+          "enum": [
+            "priority",
+            "speed",
+            "special_mechanics",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "own_move",
+        "opponent_move",
+        "first",
+        "p_own_first",
+        "basis"
+      ],
+      "additionalProperties": false
+    },
+    "matchup": {
+      "type": "object",
+      "properties": {
+        "own_id": {
+          "type": "string",
+          "pattern": "^(own|opp)_[1-9][0-9]*$"
+        },
+        "opponent_id": {
+          "type": "string",
+          "pattern": "^(own|opp)_[1-9][0-9]*$"
+        },
+        "context": {
+          "enum": [
+            "current",
+            "own_switch_in",
+            "opponent_switch_in",
+            "both_switch_in"
+          ]
+        },
+        "assumption_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "own_to_opponent": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/move_preview"
+          }
+        },
+        "opponent_to_own": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/move_preview"
+          }
+        },
+        "speed": {
+          "$ref": "#/$defs/order"
+        },
+        "move_order": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/move_order"
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "context_assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "own_id",
+        "opponent_id",
+        "context",
+        "assumption_ids",
+        "own_to_opponent",
+        "opponent_to_own",
+        "speed",
+        "move_order",
+        "limitations",
+        "context_assumptions"
+      ],
+      "additionalProperties": false
+    },
+    "residual": {
+      "type": "object",
+      "properties": {
+        "pokemon_id": {
+          "type": "string",
+          "pattern": "^(own|opp)_[1-9][0-9]*$"
+        },
+        "effect_id": {
+          "type": "string"
+        },
+        "trigger": {
+          "type": "string"
+        },
+        "hp_change": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/range"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "applies_if": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "state": {
+          "enum": [
+            "computed",
+            "estimated",
+            "unsupported",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "assumption_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "pokemon_id",
+        "effect_id",
+        "trigger",
+        "hp_change",
+        "applies_if",
+        "state",
+        "assumption_ids"
+      ],
+      "additionalProperties": false
+    },
+    "action": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "type": {
+          "enum": [
+            "move",
+            "switch"
+          ]
+        },
+        "move": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "pokemon": {
+          "type": "string",
+          "pattern": "^(own|opp)_[1-9][0-9]*$"
+        }
+      },
+      "required": [
+        "id",
+        "type"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "move"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "move"
+            ],
+            "not": {
+              "required": [
+                "pokemon"
+              ]
+            }
+          },
+          "else": {
+            "required": [
+              "pokemon"
+            ],
+            "not": {
+              "required": [
+                "move"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "preview": {
+      "type": "object",
+      "properties": {
+        "action_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "matchup_ref": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "own_id": {
+                  "type": "string",
+                  "pattern": "^(own|opp)_[1-9][0-9]*$"
+                },
+                "opponent_id": {
+                  "type": "string",
+                  "pattern": "^(own|opp)_[1-9][0-9]*$"
+                },
+                "context": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "own_id",
+                "opponent_id",
+                "context"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "move": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z0-9]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "switch_to": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(own|opp)_[1-9][0-9]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "switch_entry_effects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/effect_outcome"
+          }
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "action_id",
+        "matchup_ref",
+        "move",
+        "switch_to",
+        "switch_entry_effects",
+        "constraints"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

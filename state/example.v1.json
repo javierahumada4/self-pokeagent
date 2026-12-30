@@ -1,0 +1,3885 @@
+{
+  "schema_version": "1.0-draft",
+  "battle_id": "example-battle",
+  "format": "gen1ou",
+  "generation": 1,
+  "turn": 7,
+  "decision_id": 8,
+  "request": {
+    "id": null,
+    "phase": "move",
+    "can_switch": true,
+    "can_move": true,
+    "trapped": false,
+    "forced_move": null,
+    "disabled_moves": []
+  },
+  "own_team": {
+    "active": "own_1",
+    "counts": {
+      "team_size": 6,
+      "revealed_count": 6,
+      "unrevealed_count": 0,
+      "fainted_count": 1,
+      "alive_count_range": {
+        "min": 5,
+        "max": 5
+      }
+    },
+    "side_conditions": [],
+    "pokemon": [
+      {
+        "id": "own_1",
+        "species": "alakazam",
+        "level": 100,
+        "base_types": [
+          "psychic"
+        ],
+        "current_types": [
+          "psychic"
+        ],
+        "base_stats": {
+          "hp": 55,
+          "attack": 50,
+          "defense": 45,
+          "special": 135,
+          "speed": 120
+        },
+        "fainted": false,
+        "status": null,
+        "status_state": {
+          "applied_turn": null,
+          "source": null,
+          "source_pokemon": null,
+          "self_induced": null,
+          "turns_elapsed": null,
+          "remaining_turns": null,
+          "counters": {
+            "sleep_turns_remaining": null,
+            "toxic_counter": null
+          }
+        },
+        "boosts": {
+          "attack": 0,
+          "defense": 0,
+          "special": 0,
+          "speed": 0,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "volatile_conditions": [],
+        "stat_modifiers": {
+          "burn_attack_applications": 0,
+          "paralysis_speed_applications": 0,
+          "effective_history_known": true,
+          "notes": []
+        },
+        "last_move": {
+          "id": "thunderwave",
+          "turn": 6,
+          "target_id": "opp_1",
+          "outcome": "status_applied"
+        },
+        "last_seen_turn": 7,
+        "turns_active": null,
+        "hp": 240,
+        "max_hp": 313,
+        "hp_percent": 76.68,
+        "stats": {
+          "attack": 198,
+          "defense": 188,
+          "special": 368,
+          "speed": 338
+        },
+        "effective_stats": {
+          "attack": 198,
+          "defense": 188,
+          "special": 368,
+          "speed": 338
+        },
+        "moves": [
+          {
+            "id": "psychic",
+            "pp": 14,
+            "max_pp": 16,
+            "disabled": false,
+            "last_used_turn": 5
+          },
+          {
+            "id": "recover",
+            "pp": 32,
+            "max_pp": 32,
+            "disabled": false,
+            "last_used_turn": null
+          },
+          {
+            "id": "thunderwave",
+            "pp": 31,
+            "max_pp": 32,
+            "disabled": false,
+            "last_used_turn": 6
+          },
+          {
+            "id": "seismictoss",
+            "pp": 32,
+            "max_pp": 32,
+            "disabled": false,
+            "last_used_turn": null
+          }
+        ],
+        "current_species": "alakazam",
+        "transformed_into": null,
+        "original_moves_when_transformed": null,
+        "original_stats_when_transformed": null
+      },
+      {
+        "id": "own_2",
+        "species": "chansey",
+        "level": 100,
+        "base_types": [
+          "normal"
+        ],
+        "current_types": [
+          "normal"
+        ],
+        "base_stats": {
+          "hp": 250,
+          "attack": 5,
+          "defense": 5,
+          "special": 105,
+          "speed": 50
+        },
+        "fainted": false,
+        "status": null,
+        "status_state": {
+          "applied_turn": null,
+          "source": null,
+          "source_pokemon": null,
+          "self_induced": null,
+          "turns_elapsed": null,
+          "remaining_turns": null,
+          "counters": {
+            "sleep_turns_remaining": null,
+            "toxic_counter": null
+          }
+        },
+        "boosts": {
+          "attack": 0,
+          "defense": 0,
+          "special": 0,
+          "speed": 0,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "volatile_conditions": [],
+        "stat_modifiers": {
+          "burn_attack_applications": 0,
+          "paralysis_speed_applications": 0,
+          "effective_history_known": true,
+          "notes": []
+        },
+        "last_move": null,
+        "last_seen_turn": 7,
+        "turns_active": null,
+        "hp": 703,
+        "max_hp": 703,
+        "hp_percent": 100,
+        "stats": {
+          "attack": 108,
+          "defense": 108,
+          "special": 308,
+          "speed": 198
+        },
+        "effective_stats": {
+          "attack": 108,
+          "defense": 108,
+          "special": 308,
+          "speed": 198
+        },
+        "moves": [
+          {
+            "id": "softboiled",
+            "pp": 16,
+            "max_pp": 16,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "icebeam",
+            "pp": 16,
+            "max_pp": 16,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "thunderbolt",
+            "pp": 24,
+            "max_pp": 24,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "thunderwave",
+            "pp": 32,
+            "max_pp": 32,
+            "disabled": null,
+            "last_used_turn": null
+          }
+        ],
+        "current_species": "chansey",
+        "transformed_into": null,
+        "original_moves_when_transformed": null,
+        "original_stats_when_transformed": null
+      },
+      {
+        "id": "own_3",
+        "species": "snorlax",
+        "level": 100,
+        "base_types": [
+          "normal"
+        ],
+        "current_types": [
+          "normal"
+        ],
+        "base_stats": {
+          "hp": 160,
+          "attack": 110,
+          "defense": 65,
+          "special": 65,
+          "speed": 30
+        },
+        "fainted": false,
+        "status": null,
+        "status_state": {
+          "applied_turn": null,
+          "source": null,
+          "source_pokemon": null,
+          "self_induced": null,
+          "turns_elapsed": null,
+          "remaining_turns": null,
+          "counters": {
+            "sleep_turns_remaining": null,
+            "toxic_counter": null
+          }
+        },
+        "boosts": {
+          "attack": 0,
+          "defense": 0,
+          "special": 0,
+          "speed": 0,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "volatile_conditions": [],
+        "stat_modifiers": {
+          "burn_attack_applications": 0,
+          "paralysis_speed_applications": 0,
+          "effective_history_known": true,
+          "notes": []
+        },
+        "last_move": null,
+        "last_seen_turn": 7,
+        "turns_active": null,
+        "hp": 480,
+        "max_hp": 523,
+        "hp_percent": 91.78,
+        "stats": {
+          "attack": 318,
+          "defense": 228,
+          "special": 228,
+          "speed": 158
+        },
+        "effective_stats": {
+          "attack": 318,
+          "defense": 228,
+          "special": 228,
+          "speed": 158
+        },
+        "moves": [
+          {
+            "id": "bodyslam",
+            "pp": 23,
+            "max_pp": 24,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "reflect",
+            "pp": 32,
+            "max_pp": 32,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "rest",
+            "pp": 16,
+            "max_pp": 16,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "earthquake",
+            "pp": 16,
+            "max_pp": 16,
+            "disabled": null,
+            "last_used_turn": null
+          }
+        ],
+        "current_species": "snorlax",
+        "transformed_into": null,
+        "original_moves_when_transformed": null,
+        "original_stats_when_transformed": null
+      },
+      {
+        "id": "own_4",
+        "species": "tauros",
+        "level": 100,
+        "base_types": [
+          "normal"
+        ],
+        "current_types": [
+          "normal"
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 100,
+          "defense": 95,
+          "special": 70,
+          "speed": 110
+        },
+        "fainted": false,
+        "status": null,
+        "status_state": {
+          "applied_turn": null,
+          "source": null,
+          "source_pokemon": null,
+          "self_induced": null,
+          "turns_elapsed": null,
+          "remaining_turns": null,
+          "counters": {
+            "sleep_turns_remaining": null,
+            "toxic_counter": null
+          }
+        },
+        "boosts": {
+          "attack": 0,
+          "defense": 0,
+          "special": 0,
+          "speed": 0,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "volatile_conditions": [],
+        "stat_modifiers": {
+          "burn_attack_applications": 0,
+          "paralysis_speed_applications": 0,
+          "effective_history_known": true,
+          "notes": []
+        },
+        "last_move": null,
+        "last_seen_turn": 7,
+        "turns_active": null,
+        "hp": 353,
+        "max_hp": 353,
+        "hp_percent": 100,
+        "stats": {
+          "attack": 298,
+          "defense": 288,
+          "special": 238,
+          "speed": 318
+        },
+        "effective_stats": {
+          "attack": 298,
+          "defense": 288,
+          "special": 238,
+          "speed": 318
+        },
+        "moves": [
+          {
+            "id": "bodyslam",
+            "pp": 24,
+            "max_pp": 24,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "hyperbeam",
+            "pp": 8,
+            "max_pp": 8,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "blizzard",
+            "pp": 8,
+            "max_pp": 8,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "earthquake",
+            "pp": 16,
+            "max_pp": 16,
+            "disabled": null,
+            "last_used_turn": null
+          }
+        ],
+        "current_species": "tauros",
+        "transformed_into": null,
+        "original_moves_when_transformed": null,
+        "original_stats_when_transformed": null
+      },
+      {
+        "id": "own_5",
+        "species": "exeggutor",
+        "level": 100,
+        "base_types": [
+          "grass",
+          "psychic"
+        ],
+        "current_types": [
+          "grass",
+          "psychic"
+        ],
+        "base_stats": {
+          "hp": 95,
+          "attack": 95,
+          "defense": 85,
+          "special": 125,
+          "speed": 55
+        },
+        "fainted": false,
+        "status": null,
+        "status_state": {
+          "applied_turn": null,
+          "source": null,
+          "source_pokemon": null,
+          "self_induced": null,
+          "turns_elapsed": null,
+          "remaining_turns": null,
+          "counters": {
+            "sleep_turns_remaining": null,
+            "toxic_counter": null
+          }
+        },
+        "boosts": {
+          "attack": 0,
+          "defense": 0,
+          "special": 0,
+          "speed": 0,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "volatile_conditions": [],
+        "stat_modifiers": {
+          "burn_attack_applications": 0,
+          "paralysis_speed_applications": 0,
+          "effective_history_known": true,
+          "notes": []
+        },
+        "last_move": null,
+        "last_seen_turn": 7,
+        "turns_active": null,
+        "hp": 393,
+        "max_hp": 393,
+        "hp_percent": 100,
+        "stats": {
+          "attack": 288,
+          "defense": 268,
+          "special": 348,
+          "speed": 208
+        },
+        "effective_stats": {
+          "attack": 288,
+          "defense": 268,
+          "special": 348,
+          "speed": 208
+        },
+        "moves": [
+          {
+            "id": "sleeppowder",
+            "pp": 24,
+            "max_pp": 24,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "psychic",
+            "pp": 16,
+            "max_pp": 16,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "explosion",
+            "pp": 8,
+            "max_pp": 8,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "megadrain",
+            "pp": 16,
+            "max_pp": 16,
+            "disabled": null,
+            "last_used_turn": null
+          }
+        ],
+        "current_species": "exeggutor",
+        "transformed_into": null,
+        "original_moves_when_transformed": null,
+        "original_stats_when_transformed": null
+      },
+      {
+        "id": "own_6",
+        "species": "rhydon",
+        "level": 100,
+        "base_types": [
+          "ground",
+          "rock"
+        ],
+        "current_types": [
+          "ground",
+          "rock"
+        ],
+        "base_stats": {
+          "hp": 105,
+          "attack": 130,
+          "defense": 120,
+          "special": 45,
+          "speed": 40
+        },
+        "fainted": true,
+        "status": null,
+        "status_state": {
+          "applied_turn": null,
+          "source": null,
+          "source_pokemon": null,
+          "self_induced": null,
+          "turns_elapsed": null,
+          "remaining_turns": null,
+          "counters": {
+            "sleep_turns_remaining": null,
+            "toxic_counter": null
+          }
+        },
+        "boosts": {
+          "attack": 0,
+          "defense": 0,
+          "special": 0,
+          "speed": 0,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "volatile_conditions": [],
+        "stat_modifiers": {
+          "burn_attack_applications": 0,
+          "paralysis_speed_applications": 0,
+          "effective_history_known": true,
+          "notes": []
+        },
+        "last_move": null,
+        "last_seen_turn": 7,
+        "turns_active": null,
+        "hp": 0,
+        "max_hp": 413,
+        "hp_percent": 0,
+        "stats": {
+          "attack": 358,
+          "defense": 338,
+          "special": 188,
+          "speed": 178
+        },
+        "effective_stats": {
+          "attack": null,
+          "defense": null,
+          "special": null,
+          "speed": null
+        },
+        "moves": [
+          {
+            "id": "earthquake",
+            "pp": 15,
+            "max_pp": 16,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "rockslide",
+            "pp": 16,
+            "max_pp": 16,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "bodyslam",
+            "pp": 24,
+            "max_pp": 24,
+            "disabled": null,
+            "last_used_turn": null
+          },
+          {
+            "id": "substitute",
+            "pp": 16,
+            "max_pp": 16,
+            "disabled": null,
+            "last_used_turn": null
+          }
+        ],
+        "current_species": "rhydon",
+        "transformed_into": null,
+        "original_moves_when_transformed": null,
+        "original_stats_when_transformed": null
+      }
+    ]
+  },
+  "opponent_team": {
+    "active": "opp_1",
+    "counts": {
+      "team_size": 6,
+      "revealed_count": 2,
+      "unrevealed_count": 4,
+      "fainted_count": 0,
+      "alive_count_range": {
+        "min": 6,
+        "max": 6
+      }
+    },
+    "side_conditions": [],
+    "pokemon": [
+      {
+        "id": "opp_1",
+        "species": "chansey",
+        "level": 100,
+        "base_types": [
+          "normal"
+        ],
+        "current_types": [
+          "normal"
+        ],
+        "base_stats": {
+          "hp": 250,
+          "attack": 5,
+          "defense": 5,
+          "special": 105,
+          "speed": 50
+        },
+        "fainted": false,
+        "status": "par",
+        "status_state": {
+          "applied_turn": 6,
+          "source": "thunderwave",
+          "source_pokemon": "own_1",
+          "self_induced": false,
+          "turns_elapsed": 1,
+          "remaining_turns": null,
+          "counters": {
+            "sleep_turns_remaining": null,
+            "toxic_counter": null
+          }
+        },
+        "boosts": {
+          "attack": 0,
+          "defense": 0,
+          "special": -1,
+          "speed": 0,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "volatile_conditions": [],
+        "stat_modifiers": {
+          "burn_attack_applications": 0,
+          "paralysis_speed_applications": 1,
+          "effective_history_known": true,
+          "notes": []
+        },
+        "last_move": {
+          "id": "softboiled",
+          "turn": 6,
+          "target_id": "opp_1",
+          "outcome": "healed"
+        },
+        "last_seen_turn": 7,
+        "turns_active": null,
+        "hp_percent": 74,
+        "hp_display": {
+          "numerator": 74,
+          "denominator": 100
+        },
+        "hp_range_under_assumed_stats": {
+          "min": 514,
+          "max": 520
+        },
+        "assumed_stats": {
+          "max_hp": 703,
+          "attack": 108,
+          "defense": 108,
+          "special": 308,
+          "speed": 198
+        },
+        "stat_ranges": {
+          "max_hp": {
+            "min": 610,
+            "max": 703
+          },
+          "attack": {
+            "min": 15,
+            "max": 108
+          },
+          "defense": {
+            "min": 15,
+            "max": 108
+          },
+          "special": {
+            "min": 215,
+            "max": 308
+          },
+          "speed": {
+            "min": 105,
+            "max": 198
+          }
+        },
+        "effective_stats_assumed": {
+          "attack": 108,
+          "defense": 108,
+          "special": null,
+          "speed": 49
+        },
+        "effective_stat_ranges": {
+          "attack": {
+            "min": 15,
+            "max": 108
+          },
+          "defense": {
+            "min": 15,
+            "max": 108
+          },
+          "special": null,
+          "speed": {
+            "min": 26,
+            "max": 49
+          }
+        },
+        "assumption_id": "max_stats_opp_1",
+        "inference_evidence": [
+          {
+            "kind": "hp_change",
+            "event_ids": [
+              4
+            ],
+            "affected_stats": [
+              "special",
+              "max_hp"
+            ],
+            "description": "Observed HP drop after Psychic. The draft has not fitted a stat range from this event."
+          },
+          {
+            "kind": "status_effect",
+            "event_ids": [
+              7
+            ],
+            "affected_stats": [
+              "speed"
+            ],
+            "description": "Public paralysis application; fixture assumes no prior lingering modifier."
+          }
+        ],
+        "revealed_moves": [
+          {
+            "id": "softboiled",
+            "uses_observed": 1,
+            "pp_spends_observed": 1,
+            "max_pp_range": {
+              "min": 10,
+              "max": 16
+            },
+            "remaining_pp_range": {
+              "min": 9,
+              "max": 15
+            },
+            "last_used_turn": 6,
+            "revelation": "moveset_confirmed"
+          },
+          {
+            "id": "icebeam",
+            "uses_observed": 2,
+            "pp_spends_observed": 2,
+            "max_pp_range": {
+              "min": 10,
+              "max": 16
+            },
+            "remaining_pp_range": {
+              "min": 8,
+              "max": 14
+            },
+            "last_used_turn": null,
+            "revelation": "moveset_confirmed"
+          }
+        ],
+        "unknown_moveset_slots": {
+          "min": 0,
+          "max": 2
+        },
+        "legal_unrevealed_move_ids": [
+          "bide",
+          "blizzard",
+          "bodyslam",
+          "bubblebeam",
+          "counter",
+          "defensecurl",
+          "doubleedge",
+          "doubleslap",
+          "eggbomb",
+          "fireblast",
+          "flash",
+          "growl",
+          "hyperbeam",
+          "lightscreen",
+          "megakick",
+          "megapunch",
+          "metronome",
+          "mimic",
+          "pound",
+          "psychic",
+          "psywave",
+          "rage",
+          "reflect",
+          "rest",
+          "seismictoss",
+          "sing",
+          "skullbash",
+          "solarbeam",
+          "strength",
+          "submission",
+          "substitute",
+          "tailwhip",
+          "takedown",
+          "teleport",
+          "thunder",
+          "thunderbolt",
+          "thunderwave",
+          "toxic",
+          "triattack",
+          "watergun"
+        ],
+        "current_species": "chansey",
+        "transformed_into": null,
+        "possible_hp_range": {
+          "min": 446,
+          "max": 520
+        }
+      },
+      {
+        "id": "opp_2",
+        "species": "tauros",
+        "level": 100,
+        "base_types": [
+          "normal"
+        ],
+        "current_types": [
+          "normal"
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 100,
+          "defense": 95,
+          "special": 70,
+          "speed": 110
+        },
+        "fainted": false,
+        "status": null,
+        "status_state": {
+          "applied_turn": null,
+          "source": null,
+          "source_pokemon": null,
+          "self_induced": null,
+          "turns_elapsed": null,
+          "remaining_turns": null,
+          "counters": {
+            "sleep_turns_remaining": null,
+            "toxic_counter": null
+          }
+        },
+        "boosts": {
+          "attack": 0,
+          "defense": 0,
+          "special": 0,
+          "speed": 0,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "volatile_conditions": [],
+        "stat_modifiers": {
+          "burn_attack_applications": 0,
+          "paralysis_speed_applications": 0,
+          "effective_history_known": true,
+          "notes": []
+        },
+        "last_move": null,
+        "last_seen_turn": 5,
+        "turns_active": null,
+        "hp_percent": 82,
+        "hp_display": {
+          "numerator": 82,
+          "denominator": 100
+        },
+        "hp_range_under_assumed_stats": {
+          "min": 286,
+          "max": 289
+        },
+        "assumed_stats": {
+          "max_hp": 353,
+          "attack": 298,
+          "defense": 288,
+          "special": 238,
+          "speed": 318
+        },
+        "stat_ranges": {
+          "max_hp": {
+            "min": 260,
+            "max": 353
+          },
+          "attack": {
+            "min": 205,
+            "max": 298
+          },
+          "defense": {
+            "min": 195,
+            "max": 288
+          },
+          "special": {
+            "min": 145,
+            "max": 238
+          },
+          "speed": {
+            "min": 225,
+            "max": 318
+          }
+        },
+        "effective_stats_assumed": {
+          "attack": 298,
+          "defense": 288,
+          "special": 238,
+          "speed": 318
+        },
+        "effective_stat_ranges": {
+          "attack": {
+            "min": 205,
+            "max": 298
+          },
+          "defense": {
+            "min": 195,
+            "max": 288
+          },
+          "special": {
+            "min": 145,
+            "max": 238
+          },
+          "speed": {
+            "min": 225,
+            "max": 318
+          }
+        },
+        "assumption_id": "max_stats_opp_2",
+        "inference_evidence": [],
+        "revealed_moves": [
+          {
+            "id": "bodyslam",
+            "uses_observed": 1,
+            "pp_spends_observed": 1,
+            "max_pp_range": {
+              "min": 15,
+              "max": 24
+            },
+            "remaining_pp_range": {
+              "min": 14,
+              "max": 23
+            },
+            "last_used_turn": null,
+            "revelation": "moveset_confirmed"
+          },
+          {
+            "id": "blizzard",
+            "uses_observed": 1,
+            "pp_spends_observed": 1,
+            "max_pp_range": {
+              "min": 5,
+              "max": 8
+            },
+            "remaining_pp_range": {
+              "min": 4,
+              "max": 7
+            },
+            "last_used_turn": null,
+            "revelation": "moveset_confirmed"
+          }
+        ],
+        "unknown_moveset_slots": {
+          "min": 0,
+          "max": 2
+        },
+        "legal_unrevealed_move_ids": [
+          "bide",
+          "doubleedge",
+          "earthquake",
+          "fireblast",
+          "hyperbeam",
+          "icebeam",
+          "leer",
+          "mimic",
+          "rage",
+          "rest",
+          "skullbash",
+          "stomp",
+          "strength",
+          "substitute",
+          "tackle",
+          "tailwhip",
+          "takedown",
+          "thunder",
+          "thunderbolt",
+          "toxic"
+        ],
+        "current_species": "tauros",
+        "transformed_into": null,
+        "possible_hp_range": {
+          "min": 211,
+          "max": 289
+        }
+      }
+    ]
+  },
+  "battle_conditions": {
+    "field_conditions": [],
+    "rules": [
+      "sleep_clause_mod"
+    ],
+    "sleep_clause": {
+      "own_inflicted_sleep_target": null,
+      "opponent_inflicted_sleep_target": null,
+      "own_can_inflict_sleep": true,
+      "opponent_can_inflict_sleep": true
+    }
+  },
+  "move_data": {
+    "blizzard": {
+      "id": "blizzard",
+      "type": "ice",
+      "category": "special",
+      "base_power": 120,
+      "accuracy": 90,
+      "pp": 5,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "Has a 10% chance to freeze the target."
+    },
+    "bodyslam": {
+      "id": "bodyslam",
+      "type": "normal",
+      "category": "physical",
+      "base_power": 85,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "Has a 30% chance to paralyze the target."
+    },
+    "earthquake": {
+      "id": "earthquake",
+      "type": "ground",
+      "category": "physical",
+      "base_power": 100,
+      "accuracy": 100,
+      "pp": 10,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "No additional effect."
+    },
+    "explosion": {
+      "id": "explosion",
+      "type": "normal",
+      "category": "physical",
+      "base_power": 170,
+      "accuracy": 100,
+      "pp": 5,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "The user faints after using this move, unless this move broke the target's substitute. The target's Defense is halved during damage calculation."
+    },
+    "hyperbeam": {
+      "id": "hyperbeam",
+      "type": "normal",
+      "category": "physical",
+      "base_power": 150,
+      "accuracy": 90,
+      "pp": 5,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "If this move is successful, the user must recharge on the following turn and cannot select a move, unless the target or its substitute was knocked out by this move."
+    },
+    "icebeam": {
+      "id": "icebeam",
+      "type": "ice",
+      "category": "special",
+      "base_power": 95,
+      "accuracy": 100,
+      "pp": 10,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "Has a 10% chance to freeze the target."
+    },
+    "megadrain": {
+      "id": "megadrain",
+      "type": "grass",
+      "category": "special",
+      "base_power": 40,
+      "accuracy": 100,
+      "pp": 10,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "The user recovers 1/2 the HP lost by the target, rounded down."
+    },
+    "psychic": {
+      "id": "psychic",
+      "type": "psychic",
+      "category": "special",
+      "base_power": 90,
+      "accuracy": 100,
+      "pp": 10,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "Has a 33% chance to lower the target's Special by 1 stage."
+    },
+    "recover": {
+      "id": "recover",
+      "type": "normal",
+      "category": "status",
+      "base_power": 0,
+      "accuracy": null,
+      "pp": 20,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "The user restores 1/2 of its maximum HP, rounded down. Fails if (user's maximum HP - user's current HP + 1) is divisible by 256."
+    },
+    "reflect": {
+      "id": "reflect",
+      "type": "psychic",
+      "category": "status",
+      "base_power": 0,
+      "accuracy": null,
+      "pp": 20,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "While the user remains active, its Defense is doubled when taking damage. Critical hits ignore this protection. This effect can be removed by Haze."
+    },
+    "rest": {
+      "id": "rest",
+      "type": "psychic",
+      "category": "status",
+      "base_power": 0,
+      "accuracy": null,
+      "pp": 10,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "The user falls asleep for the next two turns and restores all of its HP, curing itself of any non-volatile status condition in the process. This does not remove the user's stat penalty for burn or paralysis. Fails if the user has full HP."
+    },
+    "rockslide": {
+      "id": "rockslide",
+      "type": "rock",
+      "category": "physical",
+      "base_power": 75,
+      "accuracy": 90,
+      "pp": 10,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "No additional effect."
+    },
+    "seismictoss": {
+      "id": "seismictoss",
+      "type": "fighting",
+      "category": "physical",
+      "base_power": 1,
+      "accuracy": 100,
+      "pp": 20,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "Deals damage to the target equal to the user's level. This move ignores type immunity."
+    },
+    "sleeppowder": {
+      "id": "sleeppowder",
+      "type": "grass",
+      "category": "status",
+      "base_power": 0,
+      "accuracy": 75,
+      "pp": 15,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "Causes the target to fall asleep."
+    },
+    "softboiled": {
+      "id": "softboiled",
+      "type": "normal",
+      "category": "status",
+      "base_power": 0,
+      "accuracy": null,
+      "pp": 10,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "The user restores 1/2 of its maximum HP, rounded down. Fails if (user's maximum HP - user's current HP + 1) is divisible by 256."
+    },
+    "substitute": {
+      "id": "substitute",
+      "type": "normal",
+      "category": "status",
+      "base_power": 0,
+      "accuracy": null,
+      "pp": 10,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "The user takes 1/4 of its maximum HP, rounded down, and puts it into a substitute to take its place in battle. The substitute has 1 HP plus the HP used to create it, and is removed once enough damage is inflicted on it or 255 damage is inflicted at once, or if the user switches out or faints. Until the substitute is broken, it receives damage from all attacks made by the opposing Pokemon and shields the user from status effects and stat stage changes caused by the opponent, unless the effect is Disable, Leech Seed, sleep, primary paralysis, or secondary confusion and the user's substitute did not break. The user still takes normal damage from status effects while behind its substitute, unless the effect is confusion damage, which is applied to the opposing Pokemon's substitute instead. If the substitute breaks during a multi-hit attack, the attack ends. Fails if the user does not have enough HP remaining to create a substitute, or if it already has a substitute. The user will create a substitute and then faint if its current HP is exactly 1/4 of its maximum HP."
+    },
+    "thunderbolt": {
+      "id": "thunderbolt",
+      "type": "electric",
+      "category": "special",
+      "base_power": 95,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "Has a 10% chance to paralyze the target."
+    },
+    "thunderwave": {
+      "id": "thunderwave",
+      "type": "electric",
+      "category": "status",
+      "base_power": 0,
+      "accuracy": 100,
+      "pp": 20,
+      "priority": 0,
+      "high_crit_ratio": false,
+      "description": "Paralyzes the target. This move does not ignore type immunity."
+    }
+  },
+  "recent_events": [
+    {
+      "turn": 5,
+      "events": [
+        {
+          "event_id": 1,
+          "kind": "switch",
+          "actor_id": "opp_2",
+          "target_ids": [],
+          "move_id": null,
+          "data": {
+            "direction": "out"
+          }
+        },
+        {
+          "event_id": 2,
+          "kind": "switch",
+          "actor_id": "opp_1",
+          "target_ids": [],
+          "move_id": null,
+          "data": {
+            "direction": "in",
+            "hp_percent": 41
+          }
+        },
+        {
+          "event_id": 3,
+          "kind": "move",
+          "actor_id": "own_1",
+          "target_ids": [
+            "opp_1"
+          ],
+          "move_id": "psychic",
+          "data": {}
+        },
+        {
+          "event_id": 4,
+          "kind": "hp_change",
+          "actor_id": "opp_1",
+          "target_ids": [
+            "opp_1"
+          ],
+          "move_id": "psychic",
+          "data": {
+            "before": 41,
+            "after": 24,
+            "unit": "reported_percent",
+            "cause_id": "own_1",
+            "critical": null
+          }
+        },
+        {
+          "event_id": 5,
+          "kind": "boost",
+          "actor_id": "opp_1",
+          "target_ids": [
+            "opp_1"
+          ],
+          "move_id": "psychic",
+          "data": {
+            "stat": "special",
+            "before": 0,
+            "after": -1,
+            "delta": -1
+          }
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "events": [
+        {
+          "event_id": 6,
+          "kind": "move",
+          "actor_id": "own_1",
+          "target_ids": [
+            "opp_1"
+          ],
+          "move_id": "thunderwave",
+          "data": {}
+        },
+        {
+          "event_id": 7,
+          "kind": "status",
+          "actor_id": "opp_1",
+          "target_ids": [
+            "opp_1"
+          ],
+          "move_id": "thunderwave",
+          "data": {
+            "before": null,
+            "after": "par",
+            "source_pokemon": "own_1"
+          }
+        },
+        {
+          "event_id": 8,
+          "kind": "move",
+          "actor_id": "opp_1",
+          "target_ids": [
+            "opp_1"
+          ],
+          "move_id": "softboiled",
+          "data": {}
+        },
+        {
+          "event_id": 9,
+          "kind": "hp_change",
+          "actor_id": "opp_1",
+          "target_ids": [
+            "opp_1"
+          ],
+          "move_id": "softboiled",
+          "data": {
+            "before": 24,
+            "after": 74,
+            "unit": "reported_percent",
+            "cause_id": "opp_1"
+          }
+        }
+      ]
+    }
+  ],
+  "history": {
+    "recent_from_turn": 5,
+    "recent_to_turn": 6,
+    "full_history_available": false,
+    "latest_event_id": 9
+  },
+  "available_actions": [
+    {
+      "id": 0,
+      "type": "move",
+      "move": "psychic"
+    },
+    {
+      "id": 1,
+      "type": "move",
+      "move": "recover"
+    },
+    {
+      "id": 2,
+      "type": "move",
+      "move": "thunderwave"
+    },
+    {
+      "id": 3,
+      "type": "move",
+      "move": "seismictoss"
+    },
+    {
+      "id": 4,
+      "type": "switch",
+      "pokemon": "own_2"
+    },
+    {
+      "id": 5,
+      "type": "switch",
+      "pokemon": "own_3"
+    },
+    {
+      "id": 6,
+      "type": "switch",
+      "pokemon": "own_4"
+    },
+    {
+      "id": 7,
+      "type": "switch",
+      "pokemon": "own_5"
+    }
+  ],
+  "calculations": {
+    "status": "partial",
+    "engine": null,
+    "scope": "all_known_matchups",
+    "assumptions": [
+      {
+        "id": "max_stats_opp_1",
+        "pokemon_id": "opp_1",
+        "basis": "Maximum legal level-100 stats as a baseline hypothesis, not private observed stats.",
+        "evidence_ids": [],
+        "limitations": [
+          "Independent stat bounds are envelopes, not a joint legal distribution.",
+          "Damage/turn-order fitting has not been implemented."
+        ]
+      },
+      {
+        "id": "max_stats_opp_2",
+        "pokemon_id": "opp_2",
+        "basis": "Maximum legal level-100 stats as a baseline hypothesis, not private observed stats.",
+        "evidence_ids": [],
+        "limitations": [
+          "Independent stat bounds are envelopes, not a joint legal distribution.",
+          "Damage/turn-order fitting has not been implemented."
+        ]
+      },
+      {
+        "id": "fixture_protocol",
+        "pokemon_id": null,
+        "basis": "Synthetic example assumes a 100-point HP display rounded upward; no earlier lasting stat modifiers and direct PP spends for confirmed moves.",
+        "evidence_ids": [
+          1,
+          2,
+          5,
+          7,
+          9
+        ],
+        "limitations": [
+          "Verify rounding, stat updates and PP semantics against the simulator before treating the sample calculations as actual Showdown output."
+        ]
+      }
+    ],
+    "matchups": [
+      {
+        "own_id": "own_1",
+        "opponent_id": "opp_1",
+        "context": "current",
+        "assumption_ids": [
+          "max_stats_opp_1",
+          "fixture_protocol"
+        ],
+        "own_to_opponent": [
+          {
+            "move": "psychic",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.234375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": true
+          },
+          {
+            "move": "recover",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [
+              {
+                "id": "heal",
+                "target": "user",
+                "probability_per_attempt": 1,
+                "applicability": "possible",
+                "hp_change": {
+                  "min": 73,
+                  "max": 73
+                },
+                "stat_changes": null,
+                "reason": null
+              }
+            ],
+            "flags": [],
+            "effects_state": "estimated",
+            "selectable_now": true
+          },
+          {
+            "move": "thunderwave",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [
+              {
+                "id": "paralysis",
+                "target": "target",
+                "probability_per_attempt": 0,
+                "applicability": "blocked",
+                "hp_change": null,
+                "stat_changes": null,
+                "reason": "target_already_has_major_status"
+              }
+            ],
+            "flags": [],
+            "effects_state": "estimated",
+            "selectable_now": true
+          },
+          {
+            "move": "seismictoss",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 2,
+            "stab_multiplier": null,
+            "effective_immunity": false,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "estimated",
+              "method": "fixed",
+              "normal_on_hit": {
+                "min": 100,
+                "max": 100,
+                "mean": 100,
+                "outcomes": [
+                  {
+                    "hp": 100,
+                    "p": 1
+                  }
+                ]
+              },
+              "critical_on_hit": null,
+              "conditional_on_hit": {
+                "min": 100,
+                "max": 100,
+                "mean": 100,
+                "outcomes": [
+                  {
+                    "hp": 100,
+                    "p": 1
+                  }
+                ]
+              },
+              "expected_raw_hp_per_attempt": 99.609375,
+              "expected_hp_loss_per_attempt": 99.609375,
+              "ko_probability_given_hit": 0,
+              "ko_probability_per_attempt": 0,
+              "ko_probability_range_per_attempt": {
+                "min": 0,
+                "max": 0
+              },
+              "repeat_ko": [],
+              "repeat_ko_assumptions": null,
+              "limitations": [
+                "fixture_assumption",
+                "no_substitute",
+                "target_stays_in"
+              ],
+              "damage_target": "pokemon",
+              "hp_loss_percent_on_hit": {
+                "min": 14.22475106685633,
+                "max": 14.22475106685633
+              },
+              "expected_hp_loss_percent_per_attempt": 14.169185633001423,
+              "substitute_break_probability_per_attempt": null
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": true
+          }
+        ],
+        "opponent_to_own": [
+          {
+            "move": "softboiled",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 0.75,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [
+              {
+                "id": "heal",
+                "target": "user",
+                "probability_per_attempt": null,
+                "applicability": "unknown",
+                "hp_change": null,
+                "stat_changes": null,
+                "reason": "Exact current HP and recovery-failure checks require the HP interval."
+              }
+            ],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "icebeam",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 0.75,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.09765625,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "speed": {
+          "state": "estimated",
+          "relation": "own_first",
+          "own_speed": 338,
+          "opponent_speed_assumed": 49,
+          "opponent_speed_range": {
+            "min": 26,
+            "max": 49
+          },
+          "own_moves_first_probability": 1,
+          "basis": "Effective speeds under current/switch-in fixture context. Equal move priority; range comparison, not policy."
+        },
+        "move_order": [
+          {
+            "own_move": "psychic",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "psychic",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "recover",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "recover",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "thunderwave",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "thunderwave",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "seismictoss",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "seismictoss",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          }
+        ],
+        "limitations": [
+          "normal_damage_engine_pending",
+          "special_effect_engine_pending"
+        ],
+        "context_assumptions": [
+          "target_stays_in"
+        ]
+      },
+      {
+        "own_id": "own_1",
+        "opponent_id": "opp_2",
+        "context": "opponent_switch_in",
+        "assumption_ids": [
+          "max_stats_opp_2",
+          "fixture_protocol"
+        ],
+        "own_to_opponent": [
+          {
+            "move": "psychic",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.234375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": true
+          },
+          {
+            "move": "recover",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [
+              {
+                "id": "heal",
+                "target": "user",
+                "probability_per_attempt": 1,
+                "applicability": "possible",
+                "hp_change": {
+                  "min": 73,
+                  "max": 73
+                },
+                "stat_changes": null,
+                "reason": null
+              }
+            ],
+            "flags": [],
+            "effects_state": "estimated",
+            "selectable_now": true
+          },
+          {
+            "move": "thunderwave",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [
+              {
+                "id": "paralysis",
+                "target": "target",
+                "probability_per_attempt": 0.99609375,
+                "applicability": "possible",
+                "hp_change": null,
+                "stat_changes": null,
+                "reason": null
+              }
+            ],
+            "flags": [],
+            "effects_state": "estimated",
+            "selectable_now": true
+          },
+          {
+            "move": "seismictoss",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 2,
+            "stab_multiplier": null,
+            "effective_immunity": false,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "estimated",
+              "method": "fixed",
+              "normal_on_hit": {
+                "min": 100,
+                "max": 100,
+                "mean": 100,
+                "outcomes": [
+                  {
+                    "hp": 100,
+                    "p": 1
+                  }
+                ]
+              },
+              "critical_on_hit": null,
+              "conditional_on_hit": {
+                "min": 100,
+                "max": 100,
+                "mean": 100,
+                "outcomes": [
+                  {
+                    "hp": 100,
+                    "p": 1
+                  }
+                ]
+              },
+              "expected_raw_hp_per_attempt": 99.609375,
+              "expected_hp_loss_per_attempt": 99.609375,
+              "ko_probability_given_hit": 0,
+              "ko_probability_per_attempt": 0,
+              "ko_probability_range_per_attempt": {
+                "min": 0,
+                "max": 0
+              },
+              "repeat_ko": [],
+              "repeat_ko_assumptions": null,
+              "limitations": [
+                "fixture_assumption",
+                "no_substitute",
+                "target_stays_in"
+              ],
+              "damage_target": "pokemon",
+              "hp_loss_percent_on_hit": {
+                "min": 28.328611898016998,
+                "max": 28.328611898016998
+              },
+              "expected_hp_loss_percent_per_attempt": 28.21795325779037,
+              "substitute_break_probability_per_attempt": null
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": true
+          }
+        ],
+        "opponent_to_own": [
+          {
+            "move": "bodyslam",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "blizzard",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "speed": {
+          "state": "estimated",
+          "relation": "own_first",
+          "own_speed": 338,
+          "opponent_speed_assumed": 318,
+          "opponent_speed_range": {
+            "min": 225,
+            "max": 318
+          },
+          "own_moves_first_probability": 1,
+          "basis": "Effective speeds under current/switch-in fixture context. Equal move priority; range comparison, not policy."
+        },
+        "move_order": [
+          {
+            "own_move": "psychic",
+            "opponent_move": "bodyslam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "psychic",
+            "opponent_move": "blizzard",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "recover",
+            "opponent_move": "bodyslam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "recover",
+            "opponent_move": "blizzard",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "thunderwave",
+            "opponent_move": "bodyslam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "thunderwave",
+            "opponent_move": "blizzard",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "seismictoss",
+            "opponent_move": "bodyslam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "seismictoss",
+            "opponent_move": "blizzard",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          }
+        ],
+        "limitations": [
+          "normal_damage_engine_pending",
+          "special_effect_engine_pending"
+        ],
+        "context_assumptions": [
+          "target_stays_in",
+          "opponent_hypothetical_entry_reset"
+        ]
+      },
+      {
+        "own_id": "own_2",
+        "opponent_id": "opp_1",
+        "context": "own_switch_in",
+        "assumption_ids": [
+          "max_stats_opp_1",
+          "fixture_protocol"
+        ],
+        "own_to_opponent": [
+          {
+            "move": "softboiled",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [
+              {
+                "id": "heal",
+                "target": "user",
+                "probability_per_attempt": 0,
+                "applicability": "blocked",
+                "hp_change": {
+                  "min": 0,
+                  "max": 0
+                },
+                "stat_changes": null,
+                "reason": "full_hp"
+              }
+            ],
+            "flags": [],
+            "effects_state": "estimated",
+            "selectable_now": null
+          },
+          {
+            "move": "icebeam",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.09765625,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "thunderbolt",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.09765625,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "thunderwave",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [
+              {
+                "id": "paralysis",
+                "target": "target",
+                "probability_per_attempt": 0,
+                "applicability": "blocked",
+                "hp_change": null,
+                "stat_changes": null,
+                "reason": "target_already_has_major_status"
+              }
+            ],
+            "flags": [],
+            "effects_state": "estimated",
+            "selectable_now": null
+          }
+        ],
+        "opponent_to_own": [
+          {
+            "move": "softboiled",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 0.75,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [
+              {
+                "id": "heal",
+                "target": "user",
+                "probability_per_attempt": null,
+                "applicability": "unknown",
+                "hp_change": null,
+                "stat_changes": null,
+                "reason": "Exact current HP and recovery-failure checks require the HP interval."
+              }
+            ],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "icebeam",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 0.75,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.09765625,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "speed": {
+          "state": "estimated",
+          "relation": "own_first",
+          "own_speed": 198,
+          "opponent_speed_assumed": 49,
+          "opponent_speed_range": {
+            "min": 26,
+            "max": 49
+          },
+          "own_moves_first_probability": 1,
+          "basis": "Effective speeds under current/switch-in fixture context. Equal move priority; range comparison, not policy."
+        },
+        "move_order": [
+          {
+            "own_move": "softboiled",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "softboiled",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "icebeam",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "icebeam",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "thunderbolt",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "thunderbolt",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "thunderwave",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "thunderwave",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          }
+        ],
+        "limitations": [
+          "normal_damage_engine_pending",
+          "special_effect_engine_pending"
+        ],
+        "context_assumptions": [
+          "target_stays_in",
+          "own_hypothetical_entry_reset"
+        ]
+      },
+      {
+        "own_id": "own_2",
+        "opponent_id": "opp_2",
+        "context": "both_switch_in",
+        "assumption_ids": [
+          "max_stats_opp_2",
+          "fixture_protocol"
+        ],
+        "own_to_opponent": [
+          {
+            "move": "softboiled",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [
+              {
+                "id": "heal",
+                "target": "user",
+                "probability_per_attempt": 0,
+                "applicability": "blocked",
+                "hp_change": {
+                  "min": 0,
+                  "max": 0
+                },
+                "stat_changes": null,
+                "reason": "full_hp"
+              }
+            ],
+            "flags": [],
+            "effects_state": "estimated",
+            "selectable_now": null
+          },
+          {
+            "move": "icebeam",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.09765625,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "thunderbolt",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.09765625,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "thunderwave",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [
+              {
+                "id": "paralysis",
+                "target": "target",
+                "probability_per_attempt": 0.99609375,
+                "applicability": "possible",
+                "hp_change": null,
+                "stat_changes": null,
+                "reason": null
+              }
+            ],
+            "flags": [],
+            "effects_state": "estimated",
+            "selectable_now": null
+          }
+        ],
+        "opponent_to_own": [
+          {
+            "move": "bodyslam",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "blizzard",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "speed": {
+          "state": "estimated",
+          "relation": "opponent_first",
+          "own_speed": 198,
+          "opponent_speed_assumed": 318,
+          "opponent_speed_range": {
+            "min": 225,
+            "max": 318
+          },
+          "own_moves_first_probability": 0,
+          "basis": "Effective speeds under current/switch-in fixture context. Equal move priority; range comparison, not policy."
+        },
+        "move_order": [
+          {
+            "own_move": "softboiled",
+            "opponent_move": "bodyslam",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "softboiled",
+            "opponent_move": "blizzard",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "icebeam",
+            "opponent_move": "bodyslam",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "icebeam",
+            "opponent_move": "blizzard",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "thunderbolt",
+            "opponent_move": "bodyslam",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "thunderbolt",
+            "opponent_move": "blizzard",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "thunderwave",
+            "opponent_move": "bodyslam",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "thunderwave",
+            "opponent_move": "blizzard",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          }
+        ],
+        "limitations": [
+          "normal_damage_engine_pending",
+          "special_effect_engine_pending"
+        ],
+        "context_assumptions": [
+          "target_stays_in",
+          "own_hypothetical_entry_reset",
+          "opponent_hypothetical_entry_reset"
+        ]
+      },
+      {
+        "own_id": "own_3",
+        "opponent_id": "opp_1",
+        "context": "own_switch_in",
+        "assumption_ids": [
+          "max_stats_opp_1",
+          "fixture_protocol"
+        ],
+        "own_to_opponent": [
+          {
+            "move": "bodyslam",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.05859375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "reflect",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "rest",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "earthquake",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.05859375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "opponent_to_own": [
+          {
+            "move": "softboiled",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 0.75,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [
+              {
+                "id": "heal",
+                "target": "user",
+                "probability_per_attempt": null,
+                "applicability": "unknown",
+                "hp_change": null,
+                "stat_changes": null,
+                "reason": "Exact current HP and recovery-failure checks require the HP interval."
+              }
+            ],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "icebeam",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 0.75,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.09765625,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "speed": {
+          "state": "estimated",
+          "relation": "own_first",
+          "own_speed": 158,
+          "opponent_speed_assumed": 49,
+          "opponent_speed_range": {
+            "min": 26,
+            "max": 49
+          },
+          "own_moves_first_probability": 1,
+          "basis": "Effective speeds under current/switch-in fixture context. Equal move priority; range comparison, not policy."
+        },
+        "move_order": [
+          {
+            "own_move": "bodyslam",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "bodyslam",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "reflect",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "reflect",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "rest",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "rest",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "earthquake",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "earthquake",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          }
+        ],
+        "limitations": [
+          "normal_damage_engine_pending",
+          "special_effect_engine_pending"
+        ],
+        "context_assumptions": [
+          "target_stays_in",
+          "own_hypothetical_entry_reset"
+        ]
+      },
+      {
+        "own_id": "own_3",
+        "opponent_id": "opp_2",
+        "context": "both_switch_in",
+        "assumption_ids": [
+          "max_stats_opp_2",
+          "fixture_protocol"
+        ],
+        "own_to_opponent": [
+          {
+            "move": "bodyslam",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.05859375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "reflect",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "rest",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "earthquake",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.05859375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "opponent_to_own": [
+          {
+            "move": "bodyslam",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "blizzard",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "speed": {
+          "state": "estimated",
+          "relation": "opponent_first",
+          "own_speed": 158,
+          "opponent_speed_assumed": 318,
+          "opponent_speed_range": {
+            "min": 225,
+            "max": 318
+          },
+          "own_moves_first_probability": 0,
+          "basis": "Effective speeds under current/switch-in fixture context. Equal move priority; range comparison, not policy."
+        },
+        "move_order": [
+          {
+            "own_move": "bodyslam",
+            "opponent_move": "bodyslam",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "bodyslam",
+            "opponent_move": "blizzard",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "reflect",
+            "opponent_move": "bodyslam",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "reflect",
+            "opponent_move": "blizzard",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "rest",
+            "opponent_move": "bodyslam",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "rest",
+            "opponent_move": "blizzard",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "earthquake",
+            "opponent_move": "bodyslam",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "earthquake",
+            "opponent_move": "blizzard",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          }
+        ],
+        "limitations": [
+          "normal_damage_engine_pending",
+          "special_effect_engine_pending"
+        ],
+        "context_assumptions": [
+          "target_stays_in",
+          "own_hypothetical_entry_reset",
+          "opponent_hypothetical_entry_reset"
+        ]
+      },
+      {
+        "own_id": "own_4",
+        "opponent_id": "opp_1",
+        "context": "own_switch_in",
+        "assumption_ids": [
+          "max_stats_opp_1",
+          "fixture_protocol"
+        ],
+        "own_to_opponent": [
+          {
+            "move": "bodyslam",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "hyperbeam",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "blizzard",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "earthquake",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "opponent_to_own": [
+          {
+            "move": "softboiled",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 0.75,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [
+              {
+                "id": "heal",
+                "target": "user",
+                "probability_per_attempt": null,
+                "applicability": "unknown",
+                "hp_change": null,
+                "stat_changes": null,
+                "reason": "Exact current HP and recovery-failure checks require the HP interval."
+              }
+            ],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "icebeam",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 0.75,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.09765625,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "speed": {
+          "state": "estimated",
+          "relation": "own_first",
+          "own_speed": 318,
+          "opponent_speed_assumed": 49,
+          "opponent_speed_range": {
+            "min": 26,
+            "max": 49
+          },
+          "own_moves_first_probability": 1,
+          "basis": "Effective speeds under current/switch-in fixture context. Equal move priority; range comparison, not policy."
+        },
+        "move_order": [
+          {
+            "own_move": "bodyslam",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "bodyslam",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "hyperbeam",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "hyperbeam",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "blizzard",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "blizzard",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "earthquake",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "earthquake",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          }
+        ],
+        "limitations": [
+          "normal_damage_engine_pending",
+          "special_effect_engine_pending"
+        ],
+        "context_assumptions": [
+          "target_stays_in",
+          "own_hypothetical_entry_reset"
+        ]
+      },
+      {
+        "own_id": "own_4",
+        "opponent_id": "opp_2",
+        "context": "both_switch_in",
+        "assumption_ids": [
+          "max_stats_opp_2",
+          "fixture_protocol"
+        ],
+        "own_to_opponent": [
+          {
+            "move": "bodyslam",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "hyperbeam",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "blizzard",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "earthquake",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "opponent_to_own": [
+          {
+            "move": "bodyslam",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "blizzard",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "speed": {
+          "state": "estimated",
+          "relation": "uncertain",
+          "own_speed": 318,
+          "opponent_speed_assumed": 318,
+          "opponent_speed_range": {
+            "min": 225,
+            "max": 318
+          },
+          "own_moves_first_probability": null,
+          "basis": "Effective speeds under current/switch-in fixture context. Equal move priority; range comparison, not policy."
+        },
+        "move_order": [
+          {
+            "own_move": "bodyslam",
+            "opponent_move": "bodyslam",
+            "first": "uncertain",
+            "p_own_first": null,
+            "basis": "speed"
+          },
+          {
+            "own_move": "bodyslam",
+            "opponent_move": "blizzard",
+            "first": "uncertain",
+            "p_own_first": null,
+            "basis": "speed"
+          },
+          {
+            "own_move": "hyperbeam",
+            "opponent_move": "bodyslam",
+            "first": "uncertain",
+            "p_own_first": null,
+            "basis": "speed"
+          },
+          {
+            "own_move": "hyperbeam",
+            "opponent_move": "blizzard",
+            "first": "uncertain",
+            "p_own_first": null,
+            "basis": "speed"
+          },
+          {
+            "own_move": "blizzard",
+            "opponent_move": "bodyslam",
+            "first": "uncertain",
+            "p_own_first": null,
+            "basis": "speed"
+          },
+          {
+            "own_move": "blizzard",
+            "opponent_move": "blizzard",
+            "first": "uncertain",
+            "p_own_first": null,
+            "basis": "speed"
+          },
+          {
+            "own_move": "earthquake",
+            "opponent_move": "bodyslam",
+            "first": "uncertain",
+            "p_own_first": null,
+            "basis": "speed"
+          },
+          {
+            "own_move": "earthquake",
+            "opponent_move": "blizzard",
+            "first": "uncertain",
+            "p_own_first": null,
+            "basis": "speed"
+          }
+        ],
+        "limitations": [
+          "normal_damage_engine_pending",
+          "special_effect_engine_pending"
+        ],
+        "context_assumptions": [
+          "target_stays_in",
+          "own_hypothetical_entry_reset",
+          "opponent_hypothetical_entry_reset"
+        ]
+      },
+      {
+        "own_id": "own_5",
+        "opponent_id": "opp_1",
+        "context": "own_switch_in",
+        "assumption_ids": [
+          "max_stats_opp_1",
+          "fixture_protocol"
+        ],
+        "own_to_opponent": [
+          {
+            "move": "sleeppowder",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "psychic",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.10546875,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "explosion",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "megadrain",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.10546875,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "opponent_to_own": [
+          {
+            "move": "softboiled",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 0.75,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [
+              {
+                "id": "heal",
+                "target": "user",
+                "probability_per_attempt": null,
+                "applicability": "unknown",
+                "hp_change": null,
+                "stat_changes": null,
+                "reason": "Exact current HP and recovery-failure checks require the HP interval."
+              }
+            ],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "icebeam",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 2,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 0.75,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.09765625,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "speed": {
+          "state": "estimated",
+          "relation": "own_first",
+          "own_speed": 208,
+          "opponent_speed_assumed": 49,
+          "opponent_speed_range": {
+            "min": 26,
+            "max": 49
+          },
+          "own_moves_first_probability": 1,
+          "basis": "Effective speeds under current/switch-in fixture context. Equal move priority; range comparison, not policy."
+        },
+        "move_order": [
+          {
+            "own_move": "sleeppowder",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "sleeppowder",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "psychic",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "psychic",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "explosion",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "explosion",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "megadrain",
+            "opponent_move": "softboiled",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          },
+          {
+            "own_move": "megadrain",
+            "opponent_move": "icebeam",
+            "first": "own",
+            "p_own_first": 1,
+            "basis": "speed"
+          }
+        ],
+        "limitations": [
+          "normal_damage_engine_pending",
+          "special_effect_engine_pending"
+        ],
+        "context_assumptions": [
+          "target_stays_in",
+          "own_hypothetical_entry_reset"
+        ]
+      },
+      {
+        "own_id": "own_5",
+        "opponent_id": "opp_2",
+        "context": "both_switch_in",
+        "assumption_ids": [
+          "max_stats_opp_2",
+          "fixture_protocol"
+        ],
+        "own_to_opponent": [
+          {
+            "move": "sleeppowder",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": null,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "not_applicable",
+              "reason": null
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "psychic",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.10546875,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "explosion",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": null,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "megadrain",
+            "provenance": "own_moveset",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.10546875,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "opponent_to_own": [
+          {
+            "move": "bodyslam",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 1,
+            "stab_multiplier": 1.5,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": 0.99609375,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          },
+          {
+            "move": "blizzard",
+            "provenance": "opponent_revealed",
+            "type_chart_multiplier": 2,
+            "stab_multiplier": 1,
+            "effective_immunity": null,
+            "priority": 0,
+            "execution_probability": 1,
+            "hit_probability_given_execution": null,
+            "critical_probability_given_hit": 0.21484375,
+            "damage": {
+              "state": "unknown",
+              "reason": "normal_damage_engine_pending"
+            },
+            "effects": [],
+            "flags": [],
+            "effects_state": "unknown",
+            "selectable_now": null
+          }
+        ],
+        "speed": {
+          "state": "estimated",
+          "relation": "opponent_first",
+          "own_speed": 208,
+          "opponent_speed_assumed": 318,
+          "opponent_speed_range": {
+            "min": 225,
+            "max": 318
+          },
+          "own_moves_first_probability": 0,
+          "basis": "Effective speeds under current/switch-in fixture context. Equal move priority; range comparison, not policy."
+        },
+        "move_order": [
+          {
+            "own_move": "sleeppowder",
+            "opponent_move": "bodyslam",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "sleeppowder",
+            "opponent_move": "blizzard",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "psychic",
+            "opponent_move": "bodyslam",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "psychic",
+            "opponent_move": "blizzard",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "explosion",
+            "opponent_move": "bodyslam",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "explosion",
+            "opponent_move": "blizzard",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "megadrain",
+            "opponent_move": "bodyslam",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          },
+          {
+            "own_move": "megadrain",
+            "opponent_move": "blizzard",
+            "first": "opponent",
+            "p_own_first": 0,
+            "basis": "speed"
+          }
+        ],
+        "limitations": [
+          "normal_damage_engine_pending",
+          "special_effect_engine_pending"
+        ],
+        "context_assumptions": [
+          "target_stays_in",
+          "own_hypothetical_entry_reset",
+          "opponent_hypothetical_entry_reset"
+        ]
+      }
+    ],
+    "residuals": [],
+    "action_previews": [
+      {
+        "action_id": 0,
+        "matchup_ref": {
+          "own_id": "own_1",
+          "opponent_id": "opp_1",
+          "context": "current"
+        },
+        "move": "psychic",
+        "switch_to": null,
+        "switch_entry_effects": [],
+        "constraints": []
+      },
+      {
+        "action_id": 1,
+        "matchup_ref": {
+          "own_id": "own_1",
+          "opponent_id": "opp_1",
+          "context": "current"
+        },
+        "move": "recover",
+        "switch_to": null,
+        "switch_entry_effects": [],
+        "constraints": []
+      },
+      {
+        "action_id": 2,
+        "matchup_ref": {
+          "own_id": "own_1",
+          "opponent_id": "opp_1",
+          "context": "current"
+        },
+        "move": "thunderwave",
+        "switch_to": null,
+        "switch_entry_effects": [],
+        "constraints": []
+      },
+      {
+        "action_id": 3,
+        "matchup_ref": {
+          "own_id": "own_1",
+          "opponent_id": "opp_1",
+          "context": "current"
+        },
+        "move": "seismictoss",
+        "switch_to": null,
+        "switch_entry_effects": [],
+        "constraints": []
+      },
+      {
+        "action_id": 4,
+        "matchup_ref": {
+          "own_id": "own_2",
+          "opponent_id": "opp_1",
+          "context": "own_switch_in"
+        },
+        "move": null,
+        "switch_to": "own_2",
+        "switch_entry_effects": [],
+        "constraints": [
+          "No opponent action prediction; inspect known incoming moves in the referenced matchup."
+        ]
+      },
+      {
+        "action_id": 5,
+        "matchup_ref": {
+          "own_id": "own_3",
+          "opponent_id": "opp_1",
+          "context": "own_switch_in"
+        },
+        "move": null,
+        "switch_to": "own_3",
+        "switch_entry_effects": [],
+        "constraints": [
+          "No opponent action prediction; inspect known incoming moves in the referenced matchup."
+        ]
+      },
+      {
+        "action_id": 6,
+        "matchup_ref": {
+          "own_id": "own_4",
+          "opponent_id": "opp_1",
+          "context": "own_switch_in"
+        },
+        "move": null,
+        "switch_to": "own_4",
+        "switch_entry_effects": [],
+        "constraints": [
+          "No opponent action prediction; inspect known incoming moves in the referenced matchup."
+        ]
+      },
+      {
+        "action_id": 7,
+        "matchup_ref": {
+          "own_id": "own_5",
+          "opponent_id": "opp_1",
+          "context": "own_switch_in"
+        },
+        "move": null,
+        "switch_to": "own_5",
+        "switch_entry_effects": [],
+        "constraints": [
+          "No opponent action prediction; inspect known incoming moves in the referenced matchup."
+        ]
+      }
+    ],
+    "limitations": [
+      "Synthetic fixture, not a captured live battle.",
+      "Only a few elementary calculations are populated for design review; null and unknown are not zero or proof of impossibility.",
+      "No private opponent simulator fields, hidden team members, RNG state or future actions.",
+      "The sample does not fit stat ranges to observed damage or turn order; a future engine must validate all simulator-specific mechanics.",
+      "The all-known-pairs scope deliberately excludes damage for unrevealed move hypotheses and unseen species; candidates are listed, and the tool can calculate them explicitly.",
+      "The synthetic status and accuracy examples are illustrative, not simulator validation; compact damage summaries may omit full probability distributions."
+    ],
+    "coverage": {
+      "own_moves": "known_and_runtime_legal",
+      "opponent_moves": "revealed_only",
+      "pairs": "all_unfainted_known_pairs",
+      "hypotheses": "legal_candidates_not_precomputed"
+    }
+  }
+}
