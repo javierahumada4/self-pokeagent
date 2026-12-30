@@ -1,0 +1,2 @@
+# TODO: Create state json from the environment and the combat history, only with the information the player can see.
+# The state should contain every information that is useful for the model and can be obtained programmatically, in order to avoid innecesary tool calls or calculations from the model.

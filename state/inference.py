@@ -1,1 +1,0 @@
-# TODO: Implement inference logic for the opponent pokemon's stats based on the observed battle history. 

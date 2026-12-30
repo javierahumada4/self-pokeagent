@@ -2,10 +2,10 @@
   "turn": 7,
   "decision_id": 8,
   "own_team": {
-    "active": "own_1",
+    "active": "own_alakazam",
     "pokemon": [
       {
-        "id": "own_1",
+        "id": "own_alakazam",
         "species": "alakazam",
         "level": 100,
         "hp": 240,
@@ -27,7 +27,7 @@
         ]
       },
       {
-        "id": "own_2",
+        "id": "own_chansey",
         "species": "chansey",
         "level": 100,
         "hp": 703,
@@ -49,7 +49,7 @@
         ]
       },
       {
-        "id": "own_3",
+        "id": "own_snorlax",
         "species": "snorlax",
         "level": 100,
         "hp": 480,
@@ -71,7 +71,7 @@
         ]
       },
       {
-        "id": "own_4",
+        "id": "own_tauros",
         "species": "tauros",
         "level": 100,
         "hp": 353,
@@ -93,7 +93,7 @@
         ]
       },
       {
-        "id": "own_5",
+        "id": "own_exeggutor",
         "species": "exeggutor",
         "level": 100,
         "hp": 393,
@@ -115,7 +115,7 @@
         ]
       },
       {
-        "id": "own_6",
+        "id": "own_rhydon",
         "species": "rhydon",
         "level": 100,
         "hp": 0,
@@ -139,12 +139,12 @@
     ]
   },
   "opponent_team": {
-    "active": "opp_1",
+    "active": "opponent_chansey",
     "team_size": 6,
     "unrevealed_count": 4,
     "pokemon": [
       {
-        "id": "opp_1",
+        "id": "opponent_chansey",
         "species": "chansey",
         "level": 100,
         "hp_percent": 74,
@@ -154,13 +154,6 @@
           "defense": 108,
           "special": 308,
           "speed": 198
-        },
-        "stat_ranges": {
-          "max_hp": {"min": 500, "max": 703},
-          "attack": {"min": 85, "max": 108},
-          "defense": {"min": 45, "max": 108},
-          "special": {"min": 203, "max": 308},
-          "speed": {"min": 154, "max": 198}
         },
         "status": "par",
         "boosts": {
@@ -173,7 +166,7 @@
         ]
       },
       {
-        "id": "opp_2",
+        "id": "opponent_tauros",
         "species": "tauros",
         "level": 100,
         "hp_percent": 82,
@@ -183,13 +176,6 @@
           "defense": 288,
           "special": 238,
           "speed": 318
-        },
-        "stat_ranges": {
-          "max_hp": {"min": 260, "max": 353},
-          "attack": {"min": 205, "max": 298},
-          "defense": {"min": 195, "max": 288},
-          "special": {"min": 145, "max": 238},
-          "speed": {"min": 225, "max": 298}
         },
         "status": null,
         "boosts": {},
